@@ -18,19 +18,6 @@ on:
       - "tools/rdf_to_csv/**"
       - "docs/csv/**"
       - ".github/workflows/generate-catalog-csvs.yml"
-  pull_request:
-    paths:
-      - "skos/amagi_ebu_AssetTypeCS.ttl"
-      - "skos/amagi_ebu_IdentifierTypeCS_amgext.rdf"
-      - "skos/amagi_ebu_PartTypeCS.ttl"
-      - "skos/ebu_ContentGenreCS_amgext.ttl"
-      - "skos/ebu_ISO639_1LanguageCodeCS_resources_amgext.rdf"
-      - "skos/ebu_Iso3166_CountryCodeCS_amgext.rdf"
-      - "skos/ebu_RoleCodeCS_amgext.rdf"
-      - "skos/ebu_ParentalGuidanceCodeCS_amgext.ttl"
-      - "tools/rdf_to_csv/**"
-      - "docs/csv/**"
-      - ".github/workflows/generate-catalog-csvs.yml"
 
 concurrency:
   group: generate-catalog-csvs-${{ github.ref }}
