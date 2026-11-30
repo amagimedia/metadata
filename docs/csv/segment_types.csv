@@ -1,0 +1,10 @@
+code,label,alternate_label,definition
+1,content,,Part type corresponding to program content in a media resource
+2,black,,Part type corresponding to black video that typically marks the scene boundaries
+3,slate,,"Part type corresponding to a title card listing important metadata of a television program, included before the first frame of the program"
+4,credits,,Part type where list of cast and crew for the asset are listed
+4.1,opening-credits,,"Part type that appears in the beginning, where list of cast and crew for the asset are listed"
+4.2,end-credits,closing-credits,"Part type that appears at the end, where list of cast and crew for the asset are listed"
+5,color-bars,,Part type corresponding to color bars that are used to calibrate the video signal
+6,intro,introduction,Part type corresponding to the introduction of a media resource
+7,recap,,Part type corresponding to a recap of the previous episode of a television program

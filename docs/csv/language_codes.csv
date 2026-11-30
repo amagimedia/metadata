@@ -1,0 +1,247 @@
+code,label
+aa,Afar
+ab,Abkhazian
+ae,Avestan
+af,Afrikaans
+ak,Akan
+am,Amharic
+an,Aragonese
+ar,Arabic
+ar-AE,Arabic-UAE
+ar-EG,Arabic-Egypt
+ar-IQ,Arabic-Iraq
+ar-LB,Arabic-Lebanon
+ar-MA,Arabic-Morocco
+ar-SA,Arabic-Saudi Arabia
+ar-TN,Arabic-Tunisia
+as,Assamese
+av,Avaric
+ay,Aymara
+az,Azerbaijani
+ba,Bashkir
+be,Belarusian
+bg,Bulgarian
+bh,Bihari
+bi,Bislama
+bm,Bambara
+bn,Bengali
+bn-BD,Bengali-Bangladesh
+bn-IN,Bengali-India
+bo,Tibetan
+br,Breton
+bs,Bosnian
+ca,Catalan; Valencian
+ce,Chechen
+ch,Chamorro
+co,Corsican
+cr,Cree
+cs,Czech
+cs-CZ,Czech-Czech Republic
+cu,"Church Slavic; Old Slavonic; Church Slavonic; Old Bulgarian; Old
+         Church Slavonic"
+cv,Chuvash
+cy,Welsh
+da,Danish
+da-DK,Danish-Denmark
+de,German
+de-AT,German-Austria
+de-BE,German-Belgium
+de-CH,German-Switzerland
+de-DE,German-Germany
+de-LU,German-Luxembourg
+dv,Divehi; Dhivehi; Maldivian
+dz,Dzongkha
+el,"Greek, Modern (1453-)"
+el-GR,Greek-Greece
+en,English
+en-AU,English-Australia
+en-CA,English-Canada
+en-GB,English-UK
+en-IE,English-Ireland
+en-IN,English-India
+en-NZ,English-NZ
+en-PH,English-Philippines
+en-SG,English-Singapore
+en-US,English-US
+en-ZA,English-South Africa
+eo,Esperanto
+es,Spanish; Castilian
+es-AR,Spanish-Argentina
+es-CL,Spanish-Chile
+es-CO,Spanish-Colombia
+es-DO,Spanish-Dominican Republic
+es-ES,Spanish-Spain
+es-MX,Spanish-Mexico
+es-PE,Spanish-Peru
+es-US,Spanish-US
+es-VE,Spanish-Venezuela
+et,Estonian
+eu,Basque
+fa,Persian
+ff,Fulah
+fi,Finnish
+fi-FI,Finnish-Finland
+fj,Fijian
+fo,Faroese
+fr,French
+fr-BE,French-Belgium
+fr-CA,French-Canada
+fr-CH,French-Switzerland
+fr-FR,French-France
+fr-LU,French-Luxembourg
+fy,Western Frisian
+ga,Irish
+gd,Gaelic; Scottish Gaelic
+gl,Galician
+gn,Guarani
+gu,Gujarati
+gv,Manx
+ha,Hausa
+he,Hebrew
+he-IL,Hebrew-Israel
+hi,Hindi
+hi-IN,Hindi-India
+ho,Hiri Motu
+hr,Croatian
+ht,Haitian; Haitian Creole
+hu,Hungarian
+hy,Armenian
+hz,Herero
+ia,"Interlingua (International Auxiliary Language
+         Association)"
+id,Indonesian
+ie,Interlingue
+ig,Igbo
+ii,Sichuan Yi
+ik,Inupiaq
+io,Ido
+is,Icelandic
+it,Italian
+it-IT,Italian-Italy
+iu,Inuktitut
+ja,Japanese
+ja-JP,Japanese-Japan
+jv,Javanese
+ka,Georgian
+kg,Kongo
+ki,Kikuyu; Gikuyu
+kj,Kuanyama; Kwanyama
+kk,Kazakh
+kl,Kalaallisut; Greenlandic
+km,Central Khmer
+kn,Kannada
+ko,Korean
+ko-KR,Korean-South Korea
+kr,Kanuri
+ks,Kashmiri
+ku,Kurdish
+kv,Komi
+kw,Cornish
+ky,Kirghiz; Kyrgyz
+la,Latin
+lb,Luxembourgish; Letzeburgesch
+lg,Ganda
+li,Limburgan; Limburger; Limburgish
+ln,Lingala
+lo,Lao
+lt,Lithuanian
+lu,Luba-Katanga
+lv,Latvian
+mg,Malagasy
+mh,Marshallese
+mi,Maori
+mk,Macedonian
+ml,Malayalam
+ml-IN,Malayalam-India
+mn,Mongolian
+mo,Moldavian
+mr,Marathi
+ms,Malay
+mt,Maltese
+my,Burmese
+na,Nauru
+nb,"Bokmal, Norwegian; Norwegian Bokmal"
+nd,"Ndebele, North; North Ndebele"
+ne,Nepali
+ng,Ndonga
+nl,Dutch; Flemish
+nl-BE,Dutch-Belgium
+nl-NL,Dutch-Netherlands
+nn,"Norwegian Nynorsk; Nynorsk, Norwegian"
+no,Norwegian
+no-NO,Norwegian-Norway
+nr,"Ndebele, South; South Ndebele"
+nv,Navajo; Navaho
+ny,Chichewa; Chewa; Nyanja
+oc,Occitan (post 1500); Provençal
+oj,Ojibwa
+om,Oromo
+or,Oriya
+os,Ossetian; Ossetic
+pa,Panjabi; Punjabi
+pi,Pali
+pl,Polish
+pl-PL,Polish-Poland
+ps,Pushto
+pt,Portuguese
+pt-BR,Portuguese-Brazil
+pt-PT,Portuguese-Portugal
+qu,Quechua
+rm,Romansh
+rn,Rundi
+ro,Romanian
+ru,Russian
+ru-RU,Russian-Russia
+rw,Kinyarwanda
+sa,Sanskrit
+sc,Sardinian
+sd,Sindhi
+se,Northern Sami
+sg,Sango
+si,Sinhala; Sinhalese
+sk,Slovak
+sk-SK,Slovak-Slovakia
+sl,Slovenian
+sm,Samoan
+sn,Shona
+so,Somali
+sq,Albanian
+sr,Serbian
+ss,Swati
+st,"Sotho, Southern"
+su,Sundanese
+sv,Swedish
+sv-SE,Swedish-Sweden
+sw,Swahili
+ta,Tamil
+ta-IN,Tamil-India
+ta-LK,Tamil-Sri Lanka
+te,Telugu
+te-IN,Telugu-India
+tg,Tajik
+th,Thai
+th-TH,Thai-Thailand
+ti,Tigrinya
+tk,Turkmen
+tl,Tagalog
+tn,Tswana
+to,Tonga (Tonga Islands)
+tr,Turkish
+tr-TR,Turkish-Turkey
+ts,Tsonga
+tt,Tatar
+tw,Twi
+ty,Tahitian
+ug,Uighur; Uyghur
+uk,Ukrainian
+ur,Urdu
+uz,Uzbek
+ve,Venda
+vi,Vietnamese
+vi-VN,Vietnamese-Vietnam
+vo,Volapük
+zh,Chinese
+zh-CN,Chinese-China
+zh-HK,Chinese-Hong Kong
+zh-SG,Chinese-Singapore
+zh-TW,Chinese-Taiwan
