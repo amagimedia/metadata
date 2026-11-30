@@ -1,5 +1,14 @@
 name: Generate catalog CSVs
 
+# Regenerates docs/csv/*.csv when SKOS sources or converters change.
+#
+# Auto-push from GitHub-hosted runners fails while amagimedia has an IP allow
+# list that does not permit runner IPs (403 on git push). Until an org admin
+# allows GitHub Actions (static runner IPs / allow-list exception / self-hosted
+# runner), this workflow verifies CSVs are up to date and fails if they are not.
+# Regenerate locally and commit:
+#   cd tools/rdf_to_csv && for s in *_to_csv.py; do python3 "$s"; done
+
 on:
   workflow_dispatch:
   push:
@@ -13,13 +22,26 @@ on:
       - "skos/ebu_RoleCodeCS_amgext.rdf"
       - "skos/ebu_ParentalGuidanceCodeCS_amgext.ttl"
       - "tools/rdf_to_csv/**"
+      - "docs/csv/**"
+  pull_request:
+    paths:
+      - "skos/amagi_ebu_AssetTypeCS.ttl"
+      - "skos/amagi_ebu_IdentifierTypeCS_amgext.rdf"
+      - "skos/amagi_ebu_PartTypeCS.ttl"
+      - "skos/ebu_ContentGenreCS_amgext.ttl"
+      - "skos/ebu_ISO639_1LanguageCodeCS_resources_amgext.rdf"
+      - "skos/ebu_Iso3166_CountryCodeCS_amgext.rdf"
+      - "skos/ebu_RoleCodeCS_amgext.rdf"
+      - "skos/ebu_ParentalGuidanceCodeCS_amgext.ttl"
+      - "tools/rdf_to_csv/**"
+      - "docs/csv/**"
 
 concurrency:
   group: generate-catalog-csvs-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   generate-csvs:
@@ -27,8 +49,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -56,10 +76,17 @@ jobs:
             python3 "${script}"
           done
 
-      - name: Commit updated CSVs
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: regenerate catalog CSVs from SKOS sources"
-          file_pattern: "docs/csv/*.csv"
-          commit_user_name: github-actions[bot]
-          commit_user_email: github-actions[bot]@users.noreply.github.com
+      - name: Verify CSVs are committed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- docs/csv/*.csv; then
+            echo "Catalog CSVs are up to date."
+          else
+            echo "::error::docs/csv is out of date after regenerating from SKOS sources."
+            echo "Run the converters locally and commit the updated CSVs:"
+            echo "  cd tools/rdf_to_csv"
+            echo "  for s in asset_types_to_csv.py identifier_types_to_csv.py segment_types_to_csv.py genres_to_csv.py language_codes_to_csv.py country_codes_to_csv.py roles_to_csv.py ratings_to_csv.py; do python3 \"\$s\"; done"
+            git --no-pager diff --stat -- docs/csv/
+            git --no-pager diff -- docs/csv/ | head -n 200
+            exit 1
+          fi
