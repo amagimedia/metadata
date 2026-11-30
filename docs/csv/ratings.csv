@@ -1,0 +1,1749 @@
+country,country_code,rating_body,rating_code,rating_label,alternate_rating_label,criteria_label,definition
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.1,PG,,,"For public viewing, with adult supervision"
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.2,G,,,General Audiences
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.3,PG13,,,Children under 13 must be accompanied by an adult.
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.4,PG15,,,Children under 15 must be accompanied by an adult.
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.5,15+,,,Not permitted for children/individuals under the age of 15
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.6,18+,,,Not permitted for children/individuals under the age of 18
+UNITED ARAB EMIRATES,AE,AE-MOI,122.1.7,21+,,,"According to this classification, the international version of movies will be shown in cinemas, with an emphasis on the strict"
+UNITED ARAB EMIRATES,AE,AE-MOI-G,79.1.1,18,,,Suitable for 18 year olds
+UNITED ARAB EMIRATES,AE,AE-MOI-G,79.1.2,21,,,Suitable for 21 year olds
+UNITED ARAB EMIRATES,AE,AE-MOI-G,79.1.3,3,,,Suitable for 3 year olds
+UNITED ARAB EMIRATES,AE,AE-MOI-G,79.1.4,16,,,Suitable for 16 year olds
+UNITED ARAB EMIRATES,AE,AE-MOI-G,79.1.5,7,,,Suitable for 7 year olds
+UNITED ARAB EMIRATES,AE,AE-MOI-G,79.1.6,12,,,Suitable for 12 year olds
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.1,G,,,Suitable for general audiences
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.2,PG-13,,,Under 13 not admitted unless accompanied by an individual over 13. Some material may not be suitable for children
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.3,PG15,,,Under 15 not admitted unless accompanied by an individual over 15. Some material may not be suitable for children
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.4,15+,,,No one under the age of 15 admitted
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.5,18+,,,No one under the age of 18 admitted
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.6,PG,,,"For public viewing, with adult supervision"
+UNITED ARAB EMIRATES,AE,AE-UAB,66.1.7,21+,,,No one under the age of 21 admitted
+ARMENIA,AM,AM-MKRF,123.1.1,0,0+,,Suitable for ages 6 and over
+ARMENIA,AM,AM-MKRF,123.1.2,6,6+,,Suitable for ages 6 and over
+ARMENIA,AM,AM-MKRF,123.1.3,12,12+,,Suitable for ages 12 and over
+ARMENIA,AM,AM-MKRF,123.1.4,14,,,For viewers aged 14 and over
+ARMENIA,AM,AM-MKRF,123.1.5,16,16+,,Suitable for ages 16 and over
+ARMENIA,AM,AM-MKRF,123.1.6,18,18+,,Suitable for ages 18 and over
+ARGENTINA,AR,AR-INCAA,1.1,ATP,,,For all ages
+ARGENTINA,AR,AR-INCAA,1.2,13,,,Not under 13
+ARGENTINA,AR,AR-INCAA,1.3,16,,,Not under 16
+ARGENTINA,AR,AR-INCAA,1.4,18,,,Not under 18
+ARGENTINA,AR,AR-INCAA,1.5,X,,,Explicit
+ARGENTINA,AR,AR-INCAA,1.6,E,,,"Exempt: sports, music, etc."
+ARGENTINA,AR,AR-INCAA,1.7,G,,,For all ages
+ARGENTINA,AR,AR-INCAA,1.8,SP,,,Parental guidance suggested
+ARGENTINA,AR,AR-INCAA,1.9,R-13,,,Not under 13 without adult supervision
+ARGENTINA,AR,AR-INCAA,1.10,R-17,,,Not under 17 without adult supervision
+ARGENTINA,AR,AR-INCAA,1.11,C,,,Adults 18 and over only; conditioned exhibition
+ARGENTINA,AR,AR-INCAA,1.12,SAM13,,,Suitable only for ages 13 and over
+ARGENTINA,AR,AR-INCAA,1.13,SAM16,,,Suitable only for ages 16 and over
+ARGENTINA,AR,AR-INCAA,1.14,SAM18,,,Suitable only for ages 18 and over
+AUSTRIA,AT,AT-BMUKK,2.1,None,,,For all ages
+AUSTRIA,AT,AT-BMUKK,2.2,6,,,6 years and above
+AUSTRIA,AT,AT-BMUKK,2.3,10,,,10 years and above
+AUSTRIA,AT,AT-BMUKK,2.4,12,,,12 years and above
+AUSTRIA,AT,AT-BMUKK,2.5,14,,,14 years and above
+AUSTRIA,AT,AT-BMUKK,2.6,16,,,16 years and above
+AUSTRIA,AT,AT-BMUKK,2.7,8,,,8 years and above
+AUSTRIA,AT,AT-BMUKK,2.8,AA,,,"For an all-ages approval, films should generally not be longer than 90 minutes."
+AUSTRIA,AT,AT-PEGI,124.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+AUSTRIA,AT,AT-PEGI,124.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+AUSTRIA,AT,AT-PEGI,124.1.3,PEGI-7,PEGI 7,,PEGI 7
+AUSTRIA,AT,AT-PEGI,124.1.4,PEGI-12,PEGI 12,,PEGI 12
+AUSTRIA,AT,AT-PEGI,124.1.5,PEGI-16,PEGI 16,,PEGI 16
+AUSTRIA,AT,AT-PEGI,124.1.6,PEGI-18,PEGI 18,,PEGI 18
+AUSTRIA,AT,AT-PEGI,124.2.1,,,Language,Language
+AUSTRIA,AT,AT-PEGI,124.2.2,,,Discrimination,Discrimination
+AUSTRIA,AT,AT-PEGI,124.2.3,,,Drugs,Drugs
+AUSTRIA,AT,AT-PEGI,124.2.4,,,Fear,Fear
+AUSTRIA,AT,AT-PEGI,124.2.5,,,Gambling,Gambling
+AUSTRIA,AT,AT-PEGI,124.2.6,,,Sex,Sex
+AUSTRIA,AT,AT-PEGI,124.2.7,,,Violence,Violence
+AUSTRIA,AT,AT-PEGI,124.2.8,,,Online gameplay,Online gameplay
+AUSTRIA,AT,AT-PEGI,124.2.9,,,In-Game Purchases,In-Game Purchases
+AUSTRALIA,AU,AU-ACMA,4.1.1,P,,,Pre-school
+AUSTRALIA,AU,AU-ACMA,4.1.2,C,,,Children
+AUSTRALIA,AU,AU-ACMA,4.1.3,G,,,General
+AUSTRALIA,AU,AU-ACMA,4.1.4,PG,,,Parental Guidance
+AUSTRALIA,AU,AU-ACMA,4.1.5,M,,,Mature
+AUSTRALIA,AU,AU-ACMA,4.1.6,MA15+,,,15 or older
+AUSTRALIA,AU,AU-ACMA,4.1.7,AV15+,,,15 or older with violent content
+AUSTRALIA,AU,AU-ACMA,4.1.8,R18+,Restricted R 18+,,18 or older
+AUSTRALIA,AU,AU-ACMA,4.1.9,X18+,Restricted X 18+,,18 or older with sexually explicit content
+AUSTRALIA,AU,AU-ACMA,4.1.10,E,Exempt,,Exempt from classification
+AUSTRALIA,AU,AU-ACMA,4.1.11,MA,,,Suitable for ages 15 and over
+AUSTRALIA,AU,AU-ACMA,4.2.1,,,A,Adult
+AUSTRALIA,AU,AU-ACMA,4.2.2,,,V,Violence
+AUSTRALIA,AU,AU-ACMA,4.2.3,,,L,Language
+AUSTRALIA,AU,AU-ACMA,4.2.4,,,S,Sex
+AUSTRALIA,AU,AU-ACMA,4.2.5,,,H,Horror
+AUSTRALIA,AU,AU-ACMA,4.2.6,,,D,Drugs
+AUSTRALIA,AU,AU-ACMA,4.2.7,,,N,Nudity
+AUSTRALIA,AU,AU-ACMA,4.2.8,,,SN,Supernatural
+AUSTRALIA,AU,AU-ACMA,4.2.9,,,M,Medical
+AUSTRALIA,AU,AU-ACMA,4.2.10,,,W,War
+AUSTRALIA,AU,AU-ACMA,4.2.11,,,B,Colorful behaviour
+AUSTRALIA,AU,AU-KCM,183.1.1,G,,,Suitable for general audiences
+AUSTRALIA,AU,AU-KCM,183.1.2,PG,,,Parental guidance recommended
+AUSTRALIA,AU,AU-KCM,183.1.3,13-V,13 - Some Violence,,Suitable for ages 13+; contains some violence
+AUSTRALIA,AU,AU-KCM,183.1.4,13-M,13 - Some Mature Elements,,Suitable for ages 13+; contains some mature elements
+AUSTRALIA,AU,AU-KCM,183.1.5,13-D,13 - Some Disturbing Elements,,Suitable for ages 13+; contains some disturbing elements
+AUSTRALIA,AU,AU-NCS,3.1,G,General,,Suitable for all ages
+AUSTRALIA,AU,AU-NCS,3.2,PG,Parental Guidance,,Parental guidance recommended
+AUSTRALIA,AU,AU-NCS,3.3,M,Mature,,Recommended for mature audiences
+AUSTRALIA,AU,AU-NCS,3.4,MA15+,,,Legally restricted. Suitable for ages 15 and over
+AUSTRALIA,AU,AU-NCS,3.5,R18+,,,Legally restricted. Suitable for ages 18 and over
+AUSTRALIA,AU,AU-NCS,3.6,X18+,Restricted to 18 and over,,Suitable for ages 18 and over
+AUSTRALIA,AU,AU-NCS,3.7,CTC,Check the Classification,,Advertising for an unclassified film or computer game. Check the classification closer to release.
+AUSTRALIA,AU,AU-NCS,3.8,RC,Refused Classification,,"Cannot be sold, hired, advertised or legally imported in Australia."
+AUSTRALIA,AU,AU-NCS,3.9,MA15,,,The content is strong in impact.
+BELGIUM,BE,BE-CICF,5.1,KT/EA,Children Allowed,,Children admitted - Suitable for all
+BELGIUM,BE,BE-CICF,5.2,KNT/ENA,Children Not Allowed,,Children not admitted (below 16 years of age)
+BELGIUM,BE,BE-CICF,5.3,E,,,Content that is completely exempt from formal age classification
+BELGIUM,BE,BE-CSA,80.1.1,10,,,Not recommended for children under 10
+BELGIUM,BE,BE-CSA,80.1.2,12,,,Not recommended for children under 12
+BELGIUM,BE,BE-CSA,80.1.3,16,,,Not recommended for children under 16
+BELGIUM,BE,BE-CSA,80.1.4,18,,,Not recommended for minors under 18
+BELGIUM,BE,BE-CSA,80.1.5,interdiction,,,Programs harming dignity or inciting crime are banned
+BELGIUM,BE,BE-Kijkwijzer,125.1.1,AL,,,Not harmful / all ages.
+BELGIUM,BE,BE-Kijkwijzer,125.1.2,6,,,Possibly harmful for children under 6.
+BELGIUM,BE,BE-Kijkwijzer,125.1.3,9,,,Possibly harmful for children under 9.
+BELGIUM,BE,BE-Kijkwijzer,125.1.4,12,,,Possibly harmful for children under 12.
+BELGIUM,BE,BE-Kijkwijzer,125.1.5,14,14 jaar,,Possibly harmful for children under 14.
+BELGIUM,BE,BE-Kijkwijzer,125.1.6,16,,,Possibly harmful for children under 16.
+BELGIUM,BE,BE-Kijkwijzer,125.1.7,18,18 jaar,,Possibly harmful for children under 18.
+BELGIUM,BE,BE-Kijkwijzer,125.2.1,,,G,G
+BELGIUM,BE,BE-Kijkwijzer,125.2.2,,,A,A
+BELGIUM,BE,BE-Kijkwijzer,125.2.3,,,S,S
+BELGIUM,BE,BE-Kijkwijzer,125.2.4,,,T,T
+BELGIUM,BE,BE-Kijkwijzer,125.2.5,,,D,D
+BELGIUM,BE,BE-Kijkwijzer,125.2.6,,,H,H
+BELGIUM,BE,BE-PEGI,126.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+BELGIUM,BE,BE-PEGI,126.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+BELGIUM,BE,BE-PEGI,126.1.3,PEGI-7,PEGI 7,,PEGI 7
+BELGIUM,BE,BE-PEGI,126.1.4,PEGI-12,PEGI 12,,PEGI 12
+BELGIUM,BE,BE-PEGI,126.1.5,PEGI-16,PEGI 16,,PEGI 16
+BELGIUM,BE,BE-PEGI,126.1.6,PEGI-18,PEGI 18,,PEGI 18
+BELGIUM,BE,BE-PEGI,126.2.1,,,Language,Language
+BELGIUM,BE,BE-PEGI,126.2.2,,,Discrimination,Discrimination
+BELGIUM,BE,BE-PEGI,126.2.3,,,Drugs,Drugs
+BELGIUM,BE,BE-PEGI,126.2.4,,,Fear,Fear
+BELGIUM,BE,BE-PEGI,126.2.5,,,Gambling,Gambling
+BELGIUM,BE,BE-PEGI,126.2.6,,,Sex,Sex
+BELGIUM,BE,BE-PEGI,126.2.7,,,Violence,Violence
+BELGIUM,BE,BE-PEGI,126.2.8,,,Online gameplay,Online gameplay
+BELGIUM,BE,BE-PEGI,126.2.9,,,In-Game Purchases,In-Game Purchases
+BELGIUM,BE,BE-WAL-CSA,127.1.1,10,déconseillés aux moins de 10 ans,,Not recommended for children under 10
+BELGIUM,BE,BE-WAL-CSA,127.1.2,12,déconseillés aux moins de 12 ans,,Not recommended for children under 12
+BELGIUM,BE,BE-WAL-CSA,127.1.3,16,déconseillés aux moins de 16 ans,,Not recommended for children under 16
+BELGIUM,BE,BE-WAL-CSA,127.1.4,18,déconseillés aux moins de 18 ans,,Not recommended for minors under 18
+BELGIUM,BE,BE-WAL-CSA,127.1.5,interdiction,interdits,,Programmes that undermine human dignity or encourage delinquent or uncivil behaviour are banned from all broadcast.
+BULGARIA,BG,BG-NFRC,6.1,A,,,When the film confirms the ideals of humanism or popularizes the national and world cultures or contributes to upbringing children
+BULGARIA,BG,BG-NFRC,6.2,B,,,All ages - When the film is in no way contrary to the universal rules of morality in this country
+BULGARIA,BG,BG-NFRC,6.3,C,,,Suitable for ages 12 and over
+BULGARIA,BG,BG-NFRC,6.4,D,,,Suitable for ages 16 and over
+BULGARIA,BG,BG-NFRC,6.5,X,,,When the film is naturalistically erotic or shows violence in an ostentatious manner
+BULGARIA,BG,BG-NFRC,6.6,C+,,,Suitable for ages 14 and over
+BULGARIA,BG,BG-NFRC,6.7,D+,,,Suitable for ages 16 and over
+BULGARIA,BG,BG-PEGI,128.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+BULGARIA,BG,BG-PEGI,128.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+BULGARIA,BG,BG-PEGI,128.1.3,PEGI-7,PEGI 7,,PEGI 7
+BULGARIA,BG,BG-PEGI,128.1.4,PEGI-12,PEGI 12,,PEGI 12
+BULGARIA,BG,BG-PEGI,128.1.5,PEGI-16,PEGI 16,,PEGI 16
+BULGARIA,BG,BG-PEGI,128.1.6,PEGI-18,PEGI 18,,PEGI 18
+BULGARIA,BG,BG-PEGI,128.2.1,,,Language,Language
+BULGARIA,BG,BG-PEGI,128.2.2,,,Discrimination,Discrimination
+BULGARIA,BG,BG-PEGI,128.2.3,,,Drugs,Drugs
+BULGARIA,BG,BG-PEGI,128.2.4,,,Fear,Fear
+BULGARIA,BG,BG-PEGI,128.2.5,,,Gambling,Gambling
+BULGARIA,BG,BG-PEGI,128.2.6,,,Sex,Sex
+BULGARIA,BG,BG-PEGI,128.2.7,,,Violence,Violence
+BULGARIA,BG,BG-PEGI,128.2.8,,,Online gameplay,Online gameplay
+BULGARIA,BG,BG-PEGI,128.2.9,,,In-Game Purchases,In-Game Purchases
+BAHRAIN,BH,BH-MIA,81.1.1,PG,,,Parental Guidance is suggested.
+BAHRAIN,BH,BH-MIA,81.1.2,G,,,General audiences
+BAHRAIN,BH,BH-MIA,81.1.3,PG-13,,,Parental guidance under 13
+BAHRAIN,BH,BH-MIA,81.1.4,PG-15,,,Parental guidance under 15
+BAHRAIN,BH,BH-MIA,81.1.5,15+,,,15 years and older
+BAHRAIN,BH,BH-MIA,81.1.6,18+,,,18 years and older
+BAHRAIN,BH,BH-MIA,81.1.7,18TC,,,Temporary 18+ pending final MIA confirmation (cinema practice).
+BAHRAIN,BH,BH-MIA,81.1.8,PG12,,,Parental guidance; under 12 admitted with parent/guardian (cinema variant).
+BAHRAIN,BH,BH-MIA,81.1.9,R15,,,Restricted 15+; under 15 not admitted (cinema variant).
+BAHRAIN,BH,BH-MIA,81.1.10,R18,,,Restricted 18+; under 18 not admitted (cinema variant).
+BRUNEI DARUSSALAM,BN,BN-Film,82.1.1,U,,,Suitable for all ages
+BRUNEI DARUSSALAM,BN,BN-Film,82.1.2,A/PG,,,Under 16 requires parental guidance
+BRUNEI DARUSSALAM,BN,BN-Film,82.1.3,X,,,Suitable for audiences aged 16 and over
+BOLIVIA,BO,BO-Film,83.1.1,TP,,,Suitable for all audiences (todo público).
+BOLIVIA,BO,BO-Film,83.1.2,14,,,Suitable for ages 14 and over.
+BOLIVIA,BO,BO-Film,83.1.3,16,,,Suitable for ages 16 and over.
+BOLIVIA,BO,BO-Film,83.1.4,18,,,Suitable for ages 18 and over.
+BRAZIL,BR,BR-DJCTQ,7.1,ER,,,Especially Recommended for Children and Adolescents. This rating means that the film is especially advised for children and adolescents.
+BRAZIL,BR,BR-DJCTQ,7.2,L,,,This rating means that the film/game can be watched/played by anyone and doesn't have any inappropriate content
+BRAZIL,BR,BR-DJCTQ,7.3,10,,,Suitable for ages 10 and over
+BRAZIL,BR,BR-DJCTQ,7.4,12,,,Suitable for ages 12 and over
+BRAZIL,BR,BR-DJCTQ,7.5,14,,,Suitable for ages 14 and over
+BRAZIL,BR,BR-DJCTQ,7.6,16,,,Suitable for ages 16 and over
+BRAZIL,BR,BR-DJCTQ,7.7,18,,,Suitable for ages 18 and over
+BRAZIL,BR,BR-DJCTQ,7.8,AL,,,Free for all audiences
+BRAZIL,BR,BR-DJCTQ,7.9,L-12,,,Content ranges from General to 12 years
+BRAZIL,BR,BR-DJCTQ,7.10,L-14,,,General to 14 years
+BRAZIL,BR,BR-DJCTQ,7.11,L-16,,,General to 16 years
+BRAZIL,BR,BR-DJCTQ,7.12,L-18,,,General to 18 years
+BRAZIL,BR,BR-DJCTQ,7.13,L-10,,,General to 10 years
+BRAZIL,BR,BR-DJCTQ,7.14,A10,,,Not recommended for under 10
+BRAZIL,BR,BR-DJCTQ,7.15,10-16,,,Content ranges from ages 10 to 16.
+BRAZIL,BR,BR-DJCTQ,7.16,10-14,,,Content ranges from ages 10 to 14.
+BRAZIL,BR,BR-DJCTQ,7.17,10-12,,,Content ranges from ages 10 to 12.
+BRAZIL,BR,BR-DJCTQ,7.18,10-18,,,Content ranges from ages 10 to 18.
+BRAZIL,BR,BR-DJCTQ,7.19,A12,,,Not recommended for under 12
+BRAZIL,BR,BR-DJCTQ,7.20,12-18,,,Content ranges from ages 12 to 18.
+BRAZIL,BR,BR-DJCTQ,7.21,12-16,,,Content ranges from ages 12 to 16.
+BRAZIL,BR,BR-DJCTQ,7.22,12-14,,,Content ranges from ages 12 to 14.
+BRAZIL,BR,BR-DJCTQ,7.23,A14,,,Not recommended for under 14
+BRAZIL,BR,BR-DJCTQ,7.24,14-18,,,Content ranges from ages 14 to 18.
+BRAZIL,BR,BR-DJCTQ,7.25,14-16,,,Content ranges from ages 14 to 16.
+BRAZIL,BR,BR-DJCTQ,7.26,A16,,,Not recommended for under 16
+BRAZIL,BR,BR-DJCTQ,7.27,16-18,,,Content ranges from ages 16 to 18.
+BRAZIL,BR,BR-DJCTQ,7.28,A18,,,Not recommended for under 18
+BELARUS,BY,BY-IBC,129.1.1,18+,,,For viewers aged 18 and over
+BELARUS,BY,BY-IBC,129.1.2,0,,,For any audience
+BELARUS,BY,BY-IBC,129.1.3,6+,,,For children over six years of age
+BELARUS,BY,BY-IBC,129.1.4,12+,,,Children under 12 may view only when accompanied by parents
+BELARUS,BY,BY-IBC,129.1.5,16+,,,For viewers aged 16 and over
+BELARUS,BY,BY-MKRF,84.1.1,18+,,,Suitable for ages 18 and over
+BELARUS,BY,BY-MKRF,84.1.2,0,,,Suitable for ages 6 and over
+BELARUS,BY,BY-MKRF,84.1.3,6+,,,Suitable for ages 6 and over
+BELARUS,BY,BY-MKRF,84.1.4,12+,,,Suitable for ages 12 and over
+BELARUS,BY,BY-MKRF,84.1.5,16+,,,Suitable for ages 16 and over
+BELARUS,BY,BY-MKRF,130.1.1,0,0+,,Suitable for ages 6 and over
+BELARUS,BY,BY-MKRF,130.1.2,6,6+,,Suitable for ages 6 and over
+BELARUS,BY,BY-MKRF,130.1.3,12,12+,,Suitable for ages 12 and over
+BELARUS,BY,BY-MKRF,130.1.4,14,,,For viewers aged 14 and over
+BELARUS,BY,BY-MKRF,130.1.5,16,16+,,Suitable for ages 16 and over
+BELARUS,BY,BY-MKRF,130.1.6,18,18+,,Suitable for ages 18 and over
+CANADA,CA,CA-AB-AFC,131.1.1,G,General,,Suitable for viewing by all ages.
+CANADA,CA,CA-AB-AFC,131.1.2,PG,Parental Guidance,,Parental guidance is advised.
+CANADA,CA,CA-AB-AFC,131.1.3,14A,14 Accompaniment,,Suitable for viewing by persons 14 years of age or older.
+CANADA,CA,CA-AB-AFC,131.1.4,18A,18 Accompaniment,,Suitable for viewing by persons 18 years of age or older.
+CANADA,CA,CA-AB-AFC,131.1.5,R,Restricted,,Admittance restricted to persons 18 years of age and older.
+CANADA,CA,CA-AB-AFC,131.2.1,,,CL,CL
+CANADA,CA,CA-AB-AFC,131.2.2,,,OL,OL
+CANADA,CA,CA-AB-AFC,131.2.3,,,V,V
+CANADA,CA,CA-AB-AFC,131.2.4,,,H,H
+CANADA,CA,CA-AB-AFC,131.2.5,,,BV,BV
+CANADA,CA,CA-AB-AFC,131.2.6,,,G,G
+CANADA,CA,CA-AB-AFC,131.2.7,,,SV,SV
+CANADA,CA,CA-AB-AFC,131.2.8,,,N,N
+CANADA,CA,CA-AB-AFC,131.2.9,,,SS,SS
+CANADA,CA,CA-AB-AFC,131.2.10,,,S,S
+CANADA,CA,CA-AB-AFC,131.2.11,,,XS,XS
+CANADA,CA,CA-AB-AFC,131.2.12,,,C,C
+CANADA,CA,CA-AB-AFC,131.2.13,,,D,D
+CANADA,CA,CA-AB-AFC,131.2.14,,,NYC,NYC
+CANADA,CA,CA-AB-AFC,131.2.15,,,NC,NC
+CANADA,CA,CA-AB-AFC,131.2.16,,,M,M
+CANADA,CA,CA-AB-AFC,131.2.17,,,DC,DC
+CANADA,CA,CA-AFC,9.1,G,General,,Suitable for viewing by all ages
+CANADA,CA,CA-AFC,9.2,PG,Parental Guidance,,Parental guidance advised. Theme or content may not be suitable for all children.
+CANADA,CA,CA-AFC,9.3,14A,,,Suitable for ages 14 and over
+CANADA,CA,CA-AFC,9.4,18A,,,Suitable for ages 18 and over
+CANADA,CA,CA-AFC,9.5,R,Restricted,,Suitable for ages 18 and over
+CANADA,CA,CA-AFC,9.6,A,Adult,,Admittance restricted to persons 18 years of age or older. Content not suitable for minors. Contains predominantly sexually explicit activity.
+CANADA,CA,CA-BC-CPBC,132.1.1,G,General,,Suitable for viewing by persons of all ages.
+CANADA,CA,CA-BC-CPBC,132.1.2,PG,Parental Guidance,,Parental guidance advised.
+CANADA,CA,CA-BC-CPBC,132.1.3,14A,14 Accompaniment,,Suitable for persons 14 years of age or older.
+CANADA,CA,CA-BC-CPBC,132.1.4,18A,18 Accompaniment,,Persons under 18 years of age must view these motion pictures accompanied by an adult.
+CANADA,CA,CA-BC-CPBC,132.1.5,R,Restricted,,Restricted to persons 18 years of age and over.
+CANADA,CA,CA-BC-CPBC,132.1.6,A,Adult,,Restricted to persons 18 years of age and over.
+CANADA,CA,CA-BC-CPBC-T,133.1.1,AP,,,Approved for exhibition with all films.
+CANADA,CA,CA-BC-CPBC-T,133.1.2,SP,,,Approved for exhibition with films classified as 14A or 18A.
+CANADA,CA,CA-BC-CPBC-T,133.1.3,R,Restricted,,Restricted trailers may be exhibited only with motion pictures classified as Restricted or Adult.
+CANADA,CA,CA-BC-CPBC-T,133.1.4,A,Adult,,Approved for exhibition with films classified as Restricted or Adult.
+CANADA,CA,CA-CBSC,12.1,C,,,Children
+CANADA,CA,CA-CBSC,12.2,C8,,,Children over 8 years
+CANADA,CA,CA-CBSC,12.3,G,General,,Considered acceptable for all age groups. Appropriate viewing for the entire family.
+CANADA,CA,CA-CBSC,12.4,PG,Parental Guidance,,Suitable for ages 8 and over
+CANADA,CA,CA-CBSC,12.5,14+,,,Over 14 Years
+CANADA,CA,CA-CBSC,12.6,18+,,,Over 18 Years
+CANADA,CA,CA-CBSC,12.7,E,Exempt,,Exempt from classification
+CANADA,CA,CA-CBSC-F,13.1,G,,,For all ages
+CANADA,CA,CA-CBSC-F,13.2,8+,,,General – Not Suitable for Young Children
+CANADA,CA,CA-CBSC-F,13.3,13+,,,For 13 and older in presence of an adult
+CANADA,CA,CA-CBSC-F,13.4,16+,,,Only for 16 and older
+CANADA,CA,CA-CBSC-F,13.5,18+,,,Only for 18 and older
+CANADA,CA,CA-CBSC-F,13.6,E,,,Exempt from classification
+CANADA,CA,CA-CHVRS,8.1,G,General; G - General,,Suitable for viewing by all ages
+CANADA,CA,CA-CHVRS,8.2,PG,Parental Guidance,,Parental guidance advised. Theme or content may not be suitable for all children.
+CANADA,CA,CA-CHVRS,8.3,14A,,,Suitable for ages 14 and over
+CANADA,CA,CA-CHVRS,8.4,18A,,,Suitable for ages 18 and over
+CANADA,CA,CA-CHVRS,8.5,R,Restricted; R - Restricted,,Suitable for ages 18 and over
+CANADA,CA,CA-CHVRS,8.6,E,Exempt; E - Exempt,,"Contains material not subject to classification, such as documentaries, nature, travel, music, arts and culture, sports and leisure, educational and"
+CANADA,CA,CA-CPBC,85.1.1,G,General,,Suitable for viewing by persons of all ages.
+CANADA,CA,CA-CPBC,85.1.2,PG,Parental Guidance,,Parental guidance advised.
+CANADA,CA,CA-CPBC,85.1.3,14A,14 Accompaniment,,Suitable for persons 14 years of age or older.
+CANADA,CA,CA-CPBC,85.1.4,18A,18 Accompaniment,,Persons under 18 years of age must view these motion pictures accompanied by an adult.
+CANADA,CA,CA-CPBC,85.1.5,R,Restricted,,Restricted to persons 18 years of age and over.
+CANADA,CA,CA-CPBC,85.1.6,A,Adult,,Restricted to persons 18 years of age and over.
+CANADA,CA,CA-CPBC-T,86.1.1,AP,,,Approved for exhibition with all films.
+CANADA,CA,CA-CPBC-T,86.1.2,SP,,,Approved for exhibition with films classified as 14A or 18A.
+CANADA,CA,CA-CPBC-T,86.1.3,R,Restricted,,Restricted trailers may be exhibited only with motion pictures classified as Restricted or Adult.
+CANADA,CA,CA-CPBC-T,86.1.4,A,Adult,,Approved for exhibition with films classified as Restricted or Adult.
+CANADA,CA,CA-ESRB,134.1.1,RP,Pending,,Not yet assigned a final ESRB rating.
+CANADA,CA,CA-ESRB,134.1.2,RP17,,,Suitable for ages 17 and over
+CANADA,CA,CA-ESRB,134.1.3,E,Everyone,,Suitable for all ages
+CANADA,CA,CA-ESRB,134.1.4,C,Early Childhood,,Content is intended for young children.
+CANADA,CA,CA-ESRB,134.1.5,10-plus,Everyone 10+,,Suitable for ages 10 and over
+CANADA,CA,CA-ESRB,134.1.6,T,Teen,,Suitable for ages 13 and over
+CANADA,CA,CA-ESRB,134.1.7,M,Mature,,Suitable for ages 17 and over
+CANADA,CA,CA-ESRB,134.1.8,A,Adults Only,,Suitable for ages 18 and over
+CANADA,CA,CA-MFCB,87.1.1,G,General,,Suitable for viewing by persons of all ages.
+CANADA,CA,CA-MFCB,87.1.2,PG,Parental Guidance,,Parental guidance advised.
+CANADA,CA,CA-MFCB,87.1.3,14A,14 Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-MFCB,87.1.4,AA,Adult Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-MFCB,87.1.5,18A,18 Accompaniment,,Suitable for viewing by persons 18 years of age and older.
+CANADA,CA,CA-MFCB,87.1.6,R,Restricted,,Admittance restricted to persons 18 years of age and over.
+CANADA,CA,CA-MFCB,87.1.7,A,Adult,,Suitable for ages 18 and over
+CANADA,CA,CA-MFCB,87.1.8,XXX,Explicit Material,,Suitable for ages 18 and over
+CANADA,CA,CA-NB-MFCB,135.1.1,G,General,,Suitable for viewing by persons of all ages.
+CANADA,CA,CA-NB-MFCB,135.1.2,PG,Parental Guidance,,Parental guidance advised.
+CANADA,CA,CA-NB-MFCB,135.1.3,14A,14 Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-NB-MFCB,135.1.4,AA,Adult Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-NB-MFCB,135.1.5,18A,18 Accompaniment,,Suitable for viewing by persons 18 years of age and older.
+CANADA,CA,CA-NB-MFCB,135.1.6,R,Restricted,,Admittance restricted to persons 18 years of age and over.
+CANADA,CA,CA-NB-MFCB,135.1.7,A,Adult,,Suitable for ages 18 and over
+CANADA,CA,CA-NB-MFCB,135.1.8,XXX,Explicit Material,,Suitable for ages 18 and over
+CANADA,CA,CA-NS-MFCB,136.1.1,G,General,,Suitable for viewing by persons of all ages.
+CANADA,CA,CA-NS-MFCB,136.1.2,PG,Parental Guidance,,Parental guidance advised.
+CANADA,CA,CA-NS-MFCB,136.1.3,14A,14 Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-NS-MFCB,136.1.4,AA,Adult Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-NS-MFCB,136.1.5,18A,18 Accompaniment,,Suitable for viewing by persons 18 years of age and older.
+CANADA,CA,CA-NS-MFCB,136.1.6,R,Restricted,,Admittance restricted to persons 18 years of age and over.
+CANADA,CA,CA-NS-MFCB,136.1.7,A,Adult,,Suitable for ages 18 and over
+CANADA,CA,CA-NS-MFCB,136.1.8,XXX,Explicit Material,,Suitable for ages 18 and over
+CANADA,CA,CA-OFRB,10.1,G,General,,Suitable for viewing by all ages
+CANADA,CA,CA-OFRB,10.2,PG,Parental Guidance,,Parental guidance advised. Theme or content may not be suitable for all children.
+CANADA,CA,CA-OFRB,10.3,14A,,,Suitable for ages 14 and over
+CANADA,CA,CA-OFRB,10.4,18A,,,Suitable for ages 18 and over
+CANADA,CA,CA-OFRB,10.5,R,Restricted,,Suitable for ages 18 and over
+CANADA,CA,CA-ON-CBSC,137.1.1,E,Exempt,,does not require an on-screen classification icon and broadcasters are not required to encode a rating into the broadcast signal.
+CANADA,CA,CA-ON-CBSC,137.1.2,C,Children,,Children
+CANADA,CA,CA-ON-CBSC,137.1.3,C8,,,Children Over 8 Years
+CANADA,CA,CA-ON-CBSC,137.1.4,G,General,,acceptable for all age groups. Appropriate viewing for the entire family.
+CANADA,CA,CA-ON-CBSC,137.1.5,PG,Parental Guidance,,"while intended for a general audience, may not be suitable for younger children (under the age of 8)"
+CANADA,CA,CA-ON-CBSC,137.1.6,14,Over 14 Years,,might not be suitable for viewers under the age of 14.
+CANADA,CA,CA-ON-CBSC,137.1.7,18,18 years and older.,,Intended for viewers 18 years and older.
+CANADA,CA,CA-ON-CBSC,137.2.1,,,Violence,Violence
+CANADA,CA,CA-ON-CBSC,137.2.2,,,Sex-Nudity,Sex-Nudity
+CANADA,CA,CA-ON-CBSC,137.2.3,,,Language,Language
+CANADA,CA,CA-ON-OFRB,138.1.1,G,All,,Suitable for viewers of all ages.
+CANADA,CA,CA-ON-OFRB,138.1.2,PG,Parental Guidance,,Parental guidance is advised.
+CANADA,CA,CA-ON-OFRB,138.1.3,14A,14 Accompanied,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-ON-OFRB,138.1.4,18A,14 Accompanied,,Suitable for viewing by persons 18 years of age and older.
+CANADA,CA,CA-ON-OFRB,138.1.5,R,RESTRICTED,,Admittance restricted to persons 18 years of age and over.
+CANADA,CA,CA-PE-MFCB,139.1.1,G,General,,Suitable for viewing by persons of all ages.
+CANADA,CA,CA-PE-MFCB,139.1.2,PG,Parental Guidance,,Parental guidance advised.
+CANADA,CA,CA-PE-MFCB,139.1.3,14A,14 Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-PE-MFCB,139.1.4,AA,Adult Accompaniment,,Suitable for viewing by persons 14 years of age and older.
+CANADA,CA,CA-PE-MFCB,139.1.5,18A,18 Accompaniment,,Suitable for viewing by persons 18 years of age and older.
+CANADA,CA,CA-PE-MFCB,139.1.6,R,Restricted,,Admittance restricted to persons 18 years of age and over.
+CANADA,CA,CA-PE-MFCB,139.1.7,A,Adult,,Suitable for ages 18 and over
+CANADA,CA,CA-PE-MFCB,139.1.8,XXX,Explicit Material,,Suitable for ages 18 and over
+CANADA,CA,CA-QC-CBSC-F,140.1.1,EC,Exempt,,Exempt from on-screen classification (typically news/non-fiction and similar).
+CANADA,CA,CA-QC-CBSC-F,140.1.2,G,General,,A classification of Visa général does not necessarily mean that the film is of interest to children.
+CANADA,CA,CA-QC-CBSC-F,140.1.3,8+,8 years and over,,General – Not Suitable for Young Children
+CANADA,CA,CA-QC-CBSC-F,140.1.4,13+,13 years and over,,The Régie classifies in this category films that require a certain level of judgement.
+CANADA,CA,CA-QC-CBSC-F,140.1.5,16+,16 years and over,,"At the age of 16, young people enter a transition period between the end of adolescence and the beginning adulthood."
+CANADA,CA,CA-QC-CBSC-F,140.1.6,18+,18 years and over,,"The film may be viewed, puchased or rented only by persons 18 years of age and over."
+CANADA,CA,CA-QC-CBSC-F,140.1.7,RC,Refusal of classification,,"The showing, sale or rental of the film is prohibited."
+CANADA,CA,CA-QC-RCQ,141.1.1,G,General,,A classification of Visa général does not necessarily mean that the film is of interest to children.
+CANADA,CA,CA-QC-RCQ,141.1.2,13+,13 years and over,,The Régie classifies in this category films that require a certain level of judgement.
+CANADA,CA,CA-QC-RCQ,141.1.3,16+,16 years and over,,"At the age of 16, young people enter a transition period between the end of adolescence and the beginning adulthood."
+CANADA,CA,CA-QC-RCQ,141.1.4,18+,18 years and over,,"The film may be viewed, puchased or rented only by persons 18 years of age and over."
+CANADA,CA,CA-QC-RCQ,141.1.5,RC,Refusal of classification,,"The showing, sale or rental of the film is prohibited."
+CANADA,CA,CA-QC-RCQ,141.2.1,,,I,Pour Enfants
+CANADA,CA,CA-QC-RCQ,141.2.2,,,Y,Not recommended for young children
+CANADA,CA,CA-QC-RCQ,141.2.3,,,L,Langage vulgaire
+CANADA,CA,CA-QC-RCQ,141.2.4,,,S,Contains significant erotic/sexual elements.
+CANADA,CA,CA-QC-RCQ,141.2.5,,,V,Violence
+CANADA,CA,CA-QC-RCQ,141.2.6,,,H,Horreur
+CANADA,CA,CA-QC-RCQ,141.2.7,,,X,Contains essentially explicit sexual activity; retail adult-section placement required.
+CANADA,CA,CA-RCQ,11.1,G,,,For all ages
+CANADA,CA,CA-RCQ,11.2,13+,,,For 13 and older in presence of an adult
+CANADA,CA,CA-RCQ,11.3,16+,,,Only for 16 and older
+CANADA,CA,CA-RCQ,11.4,18+,,,Only for 18 and older
+CANADA,CA,CA-V-Chip,72.1,Ratings,,,Rating values for this system
+SWITZERLAND,CH,CH-Film,64.1.1,0,,,General viewing for all ages.
+SWITZERLAND,CH,CH-Film,64.1.2,7,,,No one under the age of 7 admitted
+SWITZERLAND,CH,CH-Film,64.1.3,10,,,No one under the age of 10 admitted
+SWITZERLAND,CH,CH-Film,64.1.4,12,,,No one under the age of 12 admitted
+SWITZERLAND,CH,CH-Film,64.1.5,14,,,No one under the age of 14 admitted
+SWITZERLAND,CH,CH-Film,64.1.6,16,,,No one under the age of 16 admitted
+SWITZERLAND,CH,CH-Film,64.1.7,18,,,No one under the age of 18 admitted
+SWITZERLAND,CH,CH-Film,64.1.8,6,,,No one under the age of 6 admitted
+SWITZERLAND,CH,CH-Film,64.1.9,8,,,No one under the age of 8 admitted
+SWITZERLAND,CH,CH-PEGI,142.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+SWITZERLAND,CH,CH-PEGI,142.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+SWITZERLAND,CH,CH-PEGI,142.1.3,PEGI-7,PEGI 7,,PEGI 7
+SWITZERLAND,CH,CH-PEGI,142.1.4,PEGI-12,PEGI 12,,PEGI 12
+SWITZERLAND,CH,CH-PEGI,142.1.5,PEGI-16,PEGI 16,,PEGI 16
+SWITZERLAND,CH,CH-PEGI,142.1.6,PEGI-18,PEGI 18,,PEGI 18
+SWITZERLAND,CH,CH-PEGI,142.2.1,,,Language,Language
+SWITZERLAND,CH,CH-PEGI,142.2.2,,,Discrimination,Discrimination
+SWITZERLAND,CH,CH-PEGI,142.2.3,,,Drugs,Drugs
+SWITZERLAND,CH,CH-PEGI,142.2.4,,,Fear,Fear
+SWITZERLAND,CH,CH-PEGI,142.2.5,,,Gambling,Gambling
+SWITZERLAND,CH,CH-PEGI,142.2.6,,,Sex,Sex
+SWITZERLAND,CH,CH-PEGI,142.2.7,,,Violence,Violence
+SWITZERLAND,CH,CH-PEGI,142.2.8,,,Online gameplay,Online gameplay
+SWITZERLAND,CH,CH-PEGI,142.2.9,,,In-Game Purchases,In-Game Purchases
+CHILE,CL,CL-ANATEL,14.1,I,,,For all ages
+CHILE,CL,CL-ANATEL,14.2,I7,,,For ages 7 and older
+CHILE,CL,CL-ANATEL,14.3,I12,,,For ages 12 and older
+CHILE,CL,CL-ANATEL,14.4,F,,,"Shows suitable for all ages, regardless of specific content."
+CHILE,CL,CL-ANATEL,14.5,R,,,Shared responsibility - Children accompanied by an adult.
+CHILE,CL,CL-ANATEL,14.6,A,,,"For adult audiences only (ages 18 or older). Shows that contain explicit language, sex scenes, explicit situations"
+CHILE,CL,CL-ANATEL,14.7,I10,,,For ages 10 and older
+CHILE,CL,CL-ANATEL,14.8,I-7,,,Children's programming intended for ages 7 and over.
+CHILE,CL,CL-ANATEL,14.9,I-10,,,Children's programming intended for ages 10 and over.
+CHILE,CL,CL-ANATEL,14.10,I-12,,,Children's programming intended for ages 12 and over.
+CHILE,CL,CL-CCC,15.1,TE,,,All Audiences
+CHILE,CL,CL-CCC,15.2,14,,,Inappropriate for children under 14
+CHILE,CL,CL-CCC,15.3,18,,,Suitable for people aged 18 and over
+CHILE,CL,CL-CCC,15.4,18/S,,,Suitable for people aged 18 and over with sexually explicit content
+CHILE,CL,CL-CCC,15.5,18/V,,,Suitable for people aged 18 and over with extreme violence content
+CHILE,CL,CL-CCC,15.6,6,,,Not suitable for children younger than 6 years
+CHILE,CL,CL-CCC,15.7,18X,,,Ages 18 and over with pornographic content (special exhibition conditions).
+CHILE,CL,CL-CCC,15.8,7,,,TE with advisory: inconvenient/unsuitable for children under 7.
+COLOMBIA,CO,CO-MOC,17.1,T,,,All Audiences
+COLOMBIA,CO,CO-MOC,17.2,7,,,Suitable for people aged 7 and over
+COLOMBIA,CO,CO-MOC,17.3,12,,,Suitable for people aged 12 and over
+COLOMBIA,CO,CO-MOC,17.4,15,,,Suitable for people aged 15 and over
+COLOMBIA,CO,CO-MOC,17.5,18,,,Suitable for people aged 18 and over
+COLOMBIA,CO,CO-MOC,17.6,X,,,Adult - Pornographic Content
+COLOMBIA,CO,CO-MOC,17.7,E,,,Exempt
+COLOMBIA,CO,CO-MOC,17.8,Banned,,,"for movies ""containing elements inciting to crime or making a concrete endorsement of it."""
+COSTARICA,CR,CR-CCEP,88.1.1,TP7,,,All audiences; warning that persons under 7 should be accompanied by an adult
+COSTARICA,CR,CR-CCEP,88.1.2,TP,,,Todo Publico
+COSTARICA,CR,CR-CCEP,88.1.3,I,,,Children’s programming/material designed for children; content appropriate to childhood development.
+COSTARICA,CR,CR-CCEP,88.1.4,TP12,,,All audiences; under 12 accompanied by an adult
+COSTARICA,CR,CR-CCEP,88.1.5,12,,,Ages 12 and over
+COSTARICA,CR,CR-CCEP,88.1.6,15,,,Ages 15 and over
+COSTARICA,CR,CR-CCEP,88.1.7,18,,,Ages 18 and over
+CYPRUS,CY,CY-Film,143.1.1,K,,,"Suitable film for everyone, including children."
+CYPRUS,CY,CY-Film,143.1.2,E,Exempt,,Exempt
+CYPRUS,CY,CY-Film,143.1.3,K-12,,,K-12
+CYPRUS,CY,CY-Film,143.1.4,K-13,,,Suitable film for children 13+.
+CYPRUS,CY,CY-Film,143.1.5,K-15,,,Suitable for ages 15 and over
+CYPRUS,CY,CY-Film,143.1.6,K-17,,,Suitable film for adults 17+.
+CYPRUS,CY,CY-Film,143.1.7,18+,,,18+
+CYPRUS,CY,CY-Film,143.1.8,A,,,Unsuitable for minors per Law 3905/2010.
+CYPRUS,CY,CY-PEGI,144.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+CYPRUS,CY,CY-PEGI,144.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+CYPRUS,CY,CY-PEGI,144.1.3,PEGI-7,PEGI 7,,PEGI 7
+CYPRUS,CY,CY-PEGI,144.1.4,PEGI-12,PEGI 12,,PEGI 12
+CYPRUS,CY,CY-PEGI,144.1.5,PEGI-16,PEGI 16,,PEGI 16
+CYPRUS,CY,CY-PEGI,144.1.6,PEGI-18,PEGI 18,,PEGI 18
+CYPRUS,CY,CY-PEGI,144.2.1,,,Language,Language
+CYPRUS,CY,CY-PEGI,144.2.2,,,Discrimination,Discrimination
+CYPRUS,CY,CY-PEGI,144.2.3,,,Drugs,Drugs
+CYPRUS,CY,CY-PEGI,144.2.4,,,Fear,Fear
+CYPRUS,CY,CY-PEGI,144.2.5,,,Gambling,Gambling
+CYPRUS,CY,CY-PEGI,144.2.6,,,Sex,Sex
+CYPRUS,CY,CY-PEGI,144.2.7,,,Violence,Violence
+CYPRUS,CY,CY-PEGI,144.2.8,,,Online gameplay,Online gameplay
+CYPRUS,CY,CY-PEGI,144.2.9,,,In-Game Purchases,In-Game Purchases
+CZECH REPUBLIC,CZ,CZ-Film,53.1.1,U,,,Suitable for all audiences
+CZECH REPUBLIC,CZ,CZ-Film,53.1.2,12,,,unsuitable for minors under 12 years of age
+CZECH REPUBLIC,CZ,CZ-Film,53.1.3,15,,,unsuitable for minors under 15 years of age
+CZECH REPUBLIC,CZ,CZ-Film,53.1.4,18,,,unsuitable for minors and juveniles under 18 years of age.
+CZECH REPUBLIC,CZ,CZ-Film,53.1.5,E,,,Exempt from classification
+CZECH REPUBLIC,CZ,CZ-Film,53.1.6,14,,,Suitable for children 14 and over
+CZECH REPUBLIC,CZ,CZ-PEGI,145.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+CZECH REPUBLIC,CZ,CZ-PEGI,145.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+CZECH REPUBLIC,CZ,CZ-PEGI,145.1.3,PEGI-7,PEGI 7,,PEGI 7
+CZECH REPUBLIC,CZ,CZ-PEGI,145.1.4,PEGI-12,PEGI 12,,PEGI 12
+CZECH REPUBLIC,CZ,CZ-PEGI,145.1.5,PEGI-16,PEGI 16,,PEGI 16
+CZECH REPUBLIC,CZ,CZ-PEGI,145.1.6,PEGI-18,PEGI 18,,PEGI 18
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.1,,,Language,Language
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.2,,,Discrimination,Discrimination
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.3,,,Drugs,Drugs
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.4,,,Fear,Fear
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.5,,,Gambling,Gambling
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.6,,,Sex,Sex
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.7,,,Violence,Violence
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.8,,,Online gameplay,Online gameplay
+CZECH REPUBLIC,CZ,CZ-PEGI,145.2.9,,,In-Game Purchases,In-Game Purchases
+GERMANY,DE,DE-FSF,18.1,0,,,For all ages
+GERMANY,DE,DE-FSF,18.2,6,,,No one under 6 years admitted
+GERMANY,DE,DE-FSF,18.3,12,,,"People 12 or older admitted, children between 6 and 11 only when accompanied by parent or legal guardian"
+GERMANY,DE,DE-FSF,18.4,16,,,People 16 or older admitted
+GERMANY,DE,DE-FSF,18.5,18,,,"""No youth admitted"", only adults"
+GERMANY,DE,DE-FSF,18.6,12ab20uhr,,,For viewers aged 12 and over and for transmission from 8 p.m. onwards (prime time)
+GERMANY,DE,DE-FSF,18.7,X,,,Not to be broadcast
+GERMANY,DE,DE-FSK,19.1,FSK 0,0,,For all ages
+GERMANY,DE,DE-FSK,19.2,FSK 6,6,,No one under 6 years admitted
+GERMANY,DE,DE-FSK,19.3,FSK 12,12,,"People 12 or older admitted, children between 6 and 11 only when accompanied by parent or legal guardian"
+GERMANY,DE,DE-FSK,19.4,FSK 16,16,,People 16 or older admitted
+GERMANY,DE,DE-FSK,19.5,FSK 18,18,,"""No youth admitted"", only adults"
+GERMANY,DE,DE-FSK,19.6,0,,,"The ""FSK approved from age 0"" mark corresponds to the previous ""Approved without age restriction"" mark."
+GERMANY,DE,DE-FSK,19.7,6,,,"From age six, children increasingly develop the ability to process sensory impressions cognitively."
+GERMANY,DE,DE-FSK,19.8,12,,,Children and adolescents in this age group already have the ability for detached perception and rational processing.
+GERMANY,DE,DE-FSK,19.9,16,,,"For ages 16 to 18, developed media literacy can be assumed."
+GERMANY,DE,DE-FSK,19.10,18,,,FSK 18 is equivalent to previously no youth release
+GERMANY,DE,DE-FSK,19.11,Keine,,,Cinemas may show at own risk to adults only
+GERMANY,DE,DE-USK,52.1,ALL,,,For all ages
+GERMANY,DE,DE-USK,52.2,6+,,,No one under 6 years admitted
+GERMANY,DE,DE-USK,52.3,12+,,,"People 12 or older admitted, children between 6 and 11 only when accompanied by parent or legal guardian"
+GERMANY,DE,DE-USK,52.4,16+,,,People 16 or older admitted
+GERMANY,DE,DE-USK,52.5,18+,,,"""No youth admitted"", only adults"
+DENMARK,DK,DK-DR,21.1,Green,,,All ages
+DENMARK,DK,DK-DR,21.2,Yellow,,,Adult supervision
+DENMARK,DK,DK-DR,21.3,Red,,,Adult
+DENMARK,DK,DK-MBU,20.1,A,,,Approval of the film for general admittance
+DENMARK,DK,DK-MBU,20.2,7,,,"Approval of the film for general admittance, but not recommended for children under the age of 7"
+DENMARK,DK,DK-MBU,20.3,11,,,Approval of the film for admittance of children from the age of 11
+DENMARK,DK,DK-MBU,20.4,15,,,Approval of the film for admittance of children from the age of 15
+DENMARK,DK,DK-MCCYP,146.1.1,A,,,Suitable for all ages
+DENMARK,DK,DK-MCCYP,146.1.2,7,,,"Suitable for all ages, but not recommended for children under the age of 7"
+DENMARK,DK,DK-MCCYP,146.1.3,11,Approval of the film for admittance of children from the age of 11,,"Films containing frightening scenes or a touch of horror but without real violent scenes or films, which do not describe"
+DENMARK,DK,DK-MCCYP,146.1.4,15,Approval of the film for admittance of children from the age of 15,,Suitable for ages 15 and over
+DENMARK,DK,DK-PEGI,147.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+DENMARK,DK,DK-PEGI,147.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+DENMARK,DK,DK-PEGI,147.1.3,PEGI-7,PEGI 7,,PEGI 7
+DENMARK,DK,DK-PEGI,147.1.4,PEGI-12,PEGI 12,,PEGI 12
+DENMARK,DK,DK-PEGI,147.1.5,PEGI-16,PEGI 16,,PEGI 16
+DENMARK,DK,DK-PEGI,147.1.6,PEGI-18,PEGI 18,,PEGI 18
+DENMARK,DK,DK-PEGI,147.2.1,,,Language,Language
+DENMARK,DK,DK-PEGI,147.2.2,,,Discrimination,Discrimination
+DENMARK,DK,DK-PEGI,147.2.3,,,Drugs,Drugs
+DENMARK,DK,DK-PEGI,147.2.4,,,Fear,Fear
+DENMARK,DK,DK-PEGI,147.2.5,,,Gambling,Gambling
+DENMARK,DK,DK-PEGI,147.2.6,,,Sex,Sex
+DENMARK,DK,DK-PEGI,147.2.7,,,Violence,Violence
+DENMARK,DK,DK-PEGI,147.2.8,,,Online gameplay,Online gameplay
+DENMARK,DK,DK-PEGI,147.2.9,,,In-Game Purchases,In-Game Purchases
+ECUADOR,EC,EC-CNE,89.1.1,TP,,,Parental guidance rating: TP
+ECUADOR,EC,EC-CNE,89.1.2,12,,,Parental guidance rating: 12
+ECUADOR,EC,EC-CNE,89.1.3,15,,,Parental guidance rating: 15
+ECUADOR,EC,EC-CNE,89.1.4,18,,,Parental guidance rating: 18
+ECUADOR,EC,EC-CNE,89.1.5,21,,,Parental guidance rating: 21
+ECUADOR,EC,EC-CNE,89.1.6,0-6,,,Content suitable for children under 6 (ICCA).
+ECUADOR,EC,EC-CNE,89.1.7,6-12,,,Content suitable for ages 6–12 (ICCA).
+ECUADOR,EC,EC-CNE,89.1.8,S12,,,May include content unsuitable under 12; adult supervision required (ICCA).
+ECUADOR,EC,EC-CNE,89.1.9,12+,,,Suitable from age 12 (ICCA).
+ECUADOR,EC,EC-CNE,89.1.10,15+,,,Suitable from age 15 (ICCA).
+ECUADOR,EC,EC-CNE,89.1.11,18+,,,Suitable from age 18 (ICCA).
+ECUADOR,EC,EC-TV,90.1.1,A,,,Suitable for all family members / all audiences.
+ECUADOR,EC,EC-TV,90.1.2,B,,,Suitable for ages 12–18 with adult supervision.
+ECUADOR,EC,EC-TV,90.1.3,C,,,Suitable only for persons over 18.
+ESTONIA,EE,EE-Film,58.1.1,Pere,,,Family film
+ESTONIA,EE,EE-Film,58.1.2,L,,,For all audiences
+ESTONIA,EE,EE-Film,58.1.3,MS-6,,,Younger than 6 Not Recommended
+ESTONIA,EE,EE-Film,58.1.4,MS-12,,,Younger than 12 Not Recommended
+ESTONIA,EE,EE-Film,58.1.5,K-12,,,Younger than 12 Prohibited
+ESTONIA,EE,EE-Film,58.1.6,K-14,,,Younger than 14 Prohibited
+ESTONIA,EE,EE-Film,58.1.7,K-16,,,Younger than 16 Prohibited
+ESTONIA,EE,EE-Film,58.1.8,K-6,,,Younger than 6 Prohibited. Commonly know as K-E
+ESTONIA,EE,EE-Film,58.1.9,K-18,,,Younger than 18 Prohibited
+ESTONIA,EE,EE-Film,58.1.10,K18,,,Alternate spelling of K-18 used by some Estonian exhibitors.
+ESTONIA,EE,EE-PEGI,148.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+ESTONIA,EE,EE-PEGI,148.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+ESTONIA,EE,EE-PEGI,148.1.3,PEGI-7,PEGI 7,,PEGI 7
+ESTONIA,EE,EE-PEGI,148.1.4,PEGI-12,PEGI 12,,PEGI 12
+ESTONIA,EE,EE-PEGI,148.1.5,PEGI-16,PEGI 16,,PEGI 16
+ESTONIA,EE,EE-PEGI,148.1.6,PEGI-18,PEGI 18,,PEGI 18
+ESTONIA,EE,EE-PEGI,148.2.1,,,Language,Language
+ESTONIA,EE,EE-PEGI,148.2.2,,,Discrimination,Discrimination
+ESTONIA,EE,EE-PEGI,148.2.3,,,Drugs,Drugs
+ESTONIA,EE,EE-PEGI,148.2.4,,,Fear,Fear
+ESTONIA,EE,EE-PEGI,148.2.5,,,Gambling,Gambling
+ESTONIA,EE,EE-PEGI,148.2.6,,,Sex,Sex
+ESTONIA,EE,EE-PEGI,148.2.7,,,Violence,Violence
+ESTONIA,EE,EE-PEGI,148.2.8,,,Online gameplay,Online gameplay
+ESTONIA,EE,EE-PEGI,148.2.9,,,In-Game Purchases,In-Game Purchases
+EGYPT,EG,EG-Film,57.1.1,General Audience,,,Everyone is admitted
+EGYPT,EG,EG-Film,57.1.2,Adults Only,,,Restricted to audiences aged 18 and above
+EGYPT,EG,EG-Film,57.1.3,Exempt from classification,,,Exempt from classification
+EGYPT,EG,EG-Film,57.1.4,GN,,,Everyone is admitted
+EGYPT,EG,EG-Film,57.1.5,8+,,,Not suitable for children under 8
+EGYPT,EG,EG-Film,57.1.6,12+,,,Not suitable for children under 12
+EGYPT,EG,EG-Film,57.1.7,16,,,Not suitable for persons under 16
+EGYPT,EG,EG-Film,57.1.8,18,,,Restricted to audiences aged 18 and above
+EGYPT,EG,EG-Film,57.1.9,BN,,,Banned
+EGYPT,EG,EG-Film,57.1.10,G,,,General exhibition — open for all ages (cinema form).
+EGYPT,EG,EG-Film,57.1.11,PG,,,Parental guidance required.
+EGYPT,EG,EG-Film,57.1.12,16+,,,No persons under 16 admitted.
+EGYPT,EG,EG-Film,57.1.13,18+,,,No persons under 18 admitted.
+EGYPT,EG,EG-Film,57.1.14,18TC,,,Temporary 18+ pending Ministry confirmation (cinema practice).
+EGYPT,EG,EG-Film,57.1.15,Banned,,,Not permitted for exhibition.
+SPAIN,ES,ES-ICAA,22.1,ERI,,,Specially recommended for children under 7
+SPAIN,ES,ES-ICAA,22.2,TP,,,Todos los publicos; Suitable for the general public
+SPAIN,ES,ES-ICAA,22.3,7,,,For 7 and older
+SPAIN,ES,ES-ICAA,22.4,13,,,For 13 and older
+SPAIN,ES,ES-ICAA,22.5,18,,,For 18 and older
+SPAIN,ES,ES-ICAA,22.6,12,,,For 12 and older
+SPAIN,ES,ES-ICAA,22.7,16,,,For 16 and older
+SPAIN,ES,ES-ICAA,22.8,APTA,,,Suitable for all audiences
+SPAIN,ES,ES-ICAA,22.9,X,,,Banned for under eighteen years
+SPAIN,ES,ES-ICAA,22.10,ER,,,Especially recommended for children.
+SPAIN,ES,ES-PEGI,149.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+SPAIN,ES,ES-PEGI,149.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+SPAIN,ES,ES-PEGI,149.1.3,PEGI-7,PEGI 7,,PEGI 7
+SPAIN,ES,ES-PEGI,149.1.4,PEGI-12,PEGI 12,,PEGI 12
+SPAIN,ES,ES-PEGI,149.1.5,PEGI-16,PEGI 16,,PEGI 16
+SPAIN,ES,ES-PEGI,149.1.6,PEGI-18,PEGI 18,,PEGI 18
+SPAIN,ES,ES-PEGI,149.2.1,,,Language,Language
+SPAIN,ES,ES-PEGI,149.2.2,,,Discrimination,Discrimination
+SPAIN,ES,ES-PEGI,149.2.3,,,Drugs,Drugs
+SPAIN,ES,ES-PEGI,149.2.4,,,Fear,Fear
+SPAIN,ES,ES-PEGI,149.2.5,,,Gambling,Gambling
+SPAIN,ES,ES-PEGI,149.2.6,,,Sex,Sex
+SPAIN,ES,ES-PEGI,149.2.7,,,Violence,Violence
+SPAIN,ES,ES-PEGI,149.2.8,,,Online gameplay,Online gameplay
+SPAIN,ES,ES-PEGI,149.2.9,,,In-Game Purchases,In-Game Purchases
+,EU,EU-PEGI,23.1.1,3+,,,Suitable for ages 3 and over. Contains very mild violence or suggestive themes.
+,EU,EU-PEGI,23.1.2,7+,,,These games are the same as Early Childhood ratings but may include content descriptors like mild violence and in a
+,EU,EU-PEGI,23.1.3,12+,,,Suitable for ages 12 and over
+,EU,EU-PEGI,23.1.4,16+,,,Suitable for ages 16 and over
+,EU,EU-PEGI,23.1.5,18+,,,Suitable for ages 18 and over
+,EU,EU-PEGI,23.2.1,,,Profanity,Contains profanity
+,EU,EU-PEGI,23.2.2,,,Discrimination,Contains discrimination
+,EU,EU-PEGI,23.2.3,,,Drugs,Contains drug use
+,EU,EU-PEGI,23.2.4,,,Fear,Contains fear or horror
+,EU,EU-PEGI,23.2.5,,,Sex,Contains sexual content
+,EU,EU-PEGI,23.2.6,,,Violence,Contains violence
+,EU,EU-PEGI,23.2.7,,,Gambling,Contains gambling
+FINLAND,FI,FI-MEKU,150.1.1,S,Sallittu kaikenikäisille,,Allowed for all ages; programme contains no content harmful to the development of children (or only very mild content).
+FINLAND,FI,FI-MEKU,150.1.2,7,Sallittu yli 7-vuotiaille,,Suitable for ages 7 and over
+FINLAND,FI,FI-MEKU,150.1.3,12,Sallittu yli 12-vuotiaille,,Not for persons under 12; may contain content that could be harmful to children under 12.
+FINLAND,FI,FI-MEKU,150.1.4,16,Förbjudet under 18 år,,Not for persons under 16; may contain content that could be harmful to children under 16.
+FINLAND,FI,FI-MEKU,150.1.5,18,Förbjudet under 18 år,,Not for persons under 18; content considered harmful to the development of individuals under 18.
+FINLAND,FI,FI-MEKU,150.2.1,,,V,Contains violence
+FINLAND,FI,FI-MEKU,150.2.2,,,SC,Contains sexual content
+FINLAND,FI,FI-MEKU,150.2.3,,,A,Voi aiheuttaa ahdistusta
+FINLAND,FI,FI-MEKU,150.2.4,,,D,Contains substance use
+FINLAND,FI,FI-PEGI,151.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+FINLAND,FI,FI-PEGI,151.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+FINLAND,FI,FI-PEGI,151.1.3,PEGI-7,PEGI 7,,PEGI 7
+FINLAND,FI,FI-PEGI,151.1.4,PEGI-12,PEGI 12,,PEGI 12
+FINLAND,FI,FI-PEGI,151.1.5,PEGI-16,PEGI 16,,PEGI 16
+FINLAND,FI,FI-PEGI,151.1.6,PEGI-18,PEGI 18,,PEGI 18
+FINLAND,FI,FI-PEGI,151.2.1,,,Language,Language
+FINLAND,FI,FI-PEGI,151.2.2,,,Discrimination,Discrimination
+FINLAND,FI,FI-PEGI,151.2.3,,,Drugs,Drugs
+FINLAND,FI,FI-PEGI,151.2.4,,,Fear,Fear
+FINLAND,FI,FI-PEGI,151.2.5,,,Gambling,Gambling
+FINLAND,FI,FI-PEGI,151.2.6,,,Sex,Sex
+FINLAND,FI,FI-PEGI,151.2.7,,,Violence,Violence
+FINLAND,FI,FI-PEGI,151.2.8,,,Online gameplay,Online gameplay
+FINLAND,FI,FI-PEGI,151.2.9,,,In-Game Purchases,In-Game Purchases
+FINLAND,FI,FI-VET,24.1,S,,,For all ages
+FINLAND,FI,FI-VET,24.2,K-3,,,For all ages
+FINLAND,FI,FI-VET,24.3,K-7,,,For people aged 7 years and above
+FINLAND,FI,FI-VET,24.4,K-12,,,For people aged 12 years and above
+FINLAND,FI,FI-VET,24.5,K-16,,,For people aged 16 years and above
+FINLAND,FI,FI-VET,24.6,K-18,,,For people aged 18 years and above
+FRANCE,FR,FR-CNC,25.1,For all audiences,Tout public,,For all audiences
+FRANCE,FR,FR-CNC,25.2,-12,,,Unsuitable for minors under 12
+FRANCE,FR,FR-CNC,25.3,-16,,,Unsuitable for minors under 16
+FRANCE,FR,FR-CNC,25.4,-18,,,Suitable for ages 18 and over
+FRANCE,FR,FR-CNC,25.5,X,,,"Adult only, pornographic content"
+FRANCE,FR,FR-CNC,25.6,T,,,Visa authorizing exhibition for all audiences
+FRANCE,FR,FR-CNC,25.7,12,,,Visa prohibiting exhibition to minors under 12
+FRANCE,FR,FR-CNC,25.8,16,,,Visa prohibiting exhibition to minors under 16
+FRANCE,FR,FR-CNC,25.9,18,,,Visa prohibiting exhibition to minors under 18.
+FRANCE,FR,FR-CNC,25.10,interdiction,,,Visa with a total ban on exhibition
+FRANCE,FR,FR-CSA,26.1,-10,,,Not Recommended for children under 10
+FRANCE,FR,FR-CSA,26.2,-12,,,Not Recommended for children under 12
+FRANCE,FR,FR-CSA,26.3,-16,,,Not Recommended for children under 16
+FRANCE,FR,FR-CSA,26.4,-18,,,Suitable for ages 18 and over
+FRANCE,FR,FR-CSA,26.5,X,,,"Adult, pornographic content"
+FRANCE,FR,FR-CSA,26.6,Tous publics,All audiences,,Suitable for all audiences
+FRANCE,FR,FR-CSA,26.7,10,,,Not recommended for viewers under 10
+FRANCE,FR,FR-CSA,26.8,12,,,Not recommended for viewers under 12
+FRANCE,FR,FR-CSA,26.9,16,,,Not recommended for viewers under 16
+FRANCE,FR,FR-CSA,26.10,18,,,Not recommended for viewers under 18
+FRANCE,FR,FR-CSA,26.11,interdiction,,,Programmes that undermine human dignity or encourage delinquent or uncivil behaviour are banned from all broadcast.
+FRANCE,FR,FR-PEGI,152.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+FRANCE,FR,FR-PEGI,152.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+FRANCE,FR,FR-PEGI,152.1.3,PEGI-7,PEGI 7,,PEGI 7
+FRANCE,FR,FR-PEGI,152.1.4,PEGI-12,PEGI 12,,PEGI 12
+FRANCE,FR,FR-PEGI,152.1.5,PEGI-16,PEGI 16,,PEGI 16
+FRANCE,FR,FR-PEGI,152.1.6,PEGI-18,PEGI 18,,PEGI 18
+FRANCE,FR,FR-PEGI,152.2.1,,,Language,Language
+FRANCE,FR,FR-PEGI,152.2.2,,,Discrimination,Discrimination
+FRANCE,FR,FR-PEGI,152.2.3,,,Drugs,Drugs
+FRANCE,FR,FR-PEGI,152.2.4,,,Fear,Fear
+FRANCE,FR,FR-PEGI,152.2.5,,,Gambling,Gambling
+FRANCE,FR,FR-PEGI,152.2.6,,,Sex,Sex
+FRANCE,FR,FR-PEGI,152.2.7,,,Violence,Violence
+FRANCE,FR,FR-PEGI,152.2.8,,,Online gameplay,Online gameplay
+FRANCE,FR,FR-PEGI,152.2.9,,,In-Game Purchases,In-Game Purchases
+UNITED KINGDOM,GB,GB-BBFC,27.1,U,,,Suitable for all
+UNITED KINGDOM,GB,GB-BBFC,27.2,PG,,,General viewing but some scenes may be unsuitable for young children
+UNITED KINGDOM,GB,GB-BBFC,27.3,12,,,Suitable for ages 12 and over
+UNITED KINGDOM,GB,GB-BBFC,27.4,15,,,"No one under 15 years of age may see a ""15"" film or rent or buy a ""15"" video"
+UNITED KINGDOM,GB,GB-BBFC,27.5,18,,,Suitable only for adults
+UNITED KINGDOM,GB,GB-BBFC,27.6,R18,,,To be supplied only in licensed sex shops or cinemas to adults of not less than 18 years of age
+UNITED KINGDOM,GB,GB-BBFC,27.7,12A,,,Suitable for ages 12 and over
+UNITED KINGDOM,GB,GB-PEGI,153.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+UNITED KINGDOM,GB,GB-PEGI,153.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+UNITED KINGDOM,GB,GB-PEGI,153.1.3,PEGI-7,PEGI 7,,PEGI 7
+UNITED KINGDOM,GB,GB-PEGI,153.1.4,PEGI-12,PEGI 12,,PEGI 12
+UNITED KINGDOM,GB,GB-PEGI,153.1.5,PEGI-16,PEGI 16,,PEGI 16
+UNITED KINGDOM,GB,GB-PEGI,153.1.6,PEGI-18,PEGI 18,,PEGI 18
+UNITED KINGDOM,GB,GB-PEGI,153.2.1,,,Language,Language
+UNITED KINGDOM,GB,GB-PEGI,153.2.2,,,Discrimination,Discrimination
+UNITED KINGDOM,GB,GB-PEGI,153.2.3,,,Drugs,Drugs
+UNITED KINGDOM,GB,GB-PEGI,153.2.4,,,Fear,Fear
+UNITED KINGDOM,GB,GB-PEGI,153.2.5,,,Gambling,Gambling
+UNITED KINGDOM,GB,GB-PEGI,153.2.6,,,Sex,Sex
+UNITED KINGDOM,GB,GB-PEGI,153.2.7,,,Violence,Violence
+UNITED KINGDOM,GB,GB-PEGI,153.2.8,,,Online gameplay,Online gameplay
+UNITED KINGDOM,GB,GB-PEGI,153.2.9,,,In-Game Purchases,In-Game Purchases
+GREECE,GR,GR-Film,59.1.1,K,,,"Suitable film for everyone, including children. The film does not contain violence, drug abuse, or sexual content."
+GREECE,GR,GR-Film,59.1.2,K-13,,,Suitable film for children over the age of 13. The film may contain mild violence and adult themes.
+GREECE,GR,GR-Film,59.1.3,K-17,,,Legally restricted. Suitable for ages 17 and over
+GREECE,GR,GR-Film,59.1.4,E,,,Exempt from classification
+GREECE,GR,GR-Film,59.1.5,K-12,,,K-12
+GREECE,GR,GR-Film,59.1.6,K-15,,,Suitable for ages 15 and over
+GREECE,GR,GR-Film,59.1.7,18+,,,18+
+GREECE,GR,GR-Film,59.1.8,A,,,Unsuitable for minors per Law 3905/2010.
+GREECE,GR,GR-PEGI,154.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+GREECE,GR,GR-PEGI,154.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+GREECE,GR,GR-PEGI,154.1.3,PEGI-7,PEGI 7,,PEGI 7
+GREECE,GR,GR-PEGI,154.1.4,PEGI-12,PEGI 12,,PEGI 12
+GREECE,GR,GR-PEGI,154.1.5,PEGI-16,PEGI 16,,PEGI 16
+GREECE,GR,GR-PEGI,154.1.6,PEGI-18,PEGI 18,,PEGI 18
+GREECE,GR,GR-PEGI,154.2.1,,,Language,Language
+GREECE,GR,GR-PEGI,154.2.2,,,Discrimination,Discrimination
+GREECE,GR,GR-PEGI,154.2.3,,,Drugs,Drugs
+GREECE,GR,GR-PEGI,154.2.4,,,Fear,Fear
+GREECE,GR,GR-PEGI,154.2.5,,,Gambling,Gambling
+GREECE,GR,GR-PEGI,154.2.6,,,Sex,Sex
+GREECE,GR,GR-PEGI,154.2.7,,,Violence,Violence
+GREECE,GR,GR-PEGI,154.2.8,,,Online gameplay,Online gameplay
+GREECE,GR,GR-PEGI,154.2.9,,,In-Game Purchases,In-Game Purchases
+HONGKONG,HK,HK-FCO,155.1.1,I,Category I,,Suitable for All Ages
+HONGKONG,HK,HK-FCO,155.1.2,IIA,Category IIA,,Not Suitable for Children
+HONGKONG,HK,HK-FCO,155.1.3,IIB,Category IIB,,Not Suitable for for young persons and children.
+HONGKONG,HK,HK-FCO,155.1.4,III,Category III,,Approved for exhibition only to those who have attained the age of 18 years
+HONGKONG,HK,HK-HKBA,16.1.1,PG,Parental Guidance,,"Programmes classified ""PG"" may contain adult themes or concepts but must remain suitable for children to watch under the guidance"
+HONGKONG,HK,HK-HKBA,16.1.2,M,Mature,,"Programmes classified ""M"" are recommended for viewing by grown-up members of the family only."
+HONGKONG,HK,HK-HKBA,16.2.1,,,Violence,Contains violence
+HONGKONG,HK,HK-HKBA,16.2.2,,,Language,Contains strong or coarse language
+HONGKONG,HK,HK-HKBA,16.2.3,,,Sex and nudity,Contains sex and nudity
+HONGKONG,HK,HK-HKBA,16.2.4,,,Sexual Violence,Contains sexual violence
+HONGKONG,HK,HK-HKBA,16.2.5,,,Drugs and alcohol,Contains drugs and alcohol
+HONGKONG,HK,HK-HKBA,16.2.6,,,Dangerous behaviour,Depicts dangerous behaviour
+HONGKONG,HK,HK-HKBA,16.2.7,,,Hanging scenes,Contains hanging scenes
+HONGKONG,HK,HK-HKBA,16.2.8,,,Bad taste and indecency,Contains bad taste or indecency
+HONGKONG,HK,HK-HKBA,16.2.9,,,Scenes of extreme suffering and distress,Depicts extreme suffering or distress
+HONGKONG,HK,HK-HKBA,16.2.10,,,"Exorcism, psychic or occultic practice and depiction of the
+         supernatural","Depicts exorcism, occult practices, or the supernatural"
+HONGKONG,HK,HK-HKBA,16.2.11,,,Triad expressions and ceremonies,Depicts triad expressions or ceremonies
+HONDURAS,HN,HN-Film,91.1.1,G,,,All audiences
+HONDURAS,HN,HN-Film,91.1.2,12,,,Not suitable for under 12
+HONDURAS,HN,HN-Film,91.1.3,15,,,Not suitable for under 15
+HONDURAS,HN,HN-Film,91.1.4,18,,,Not suitable for under 18
+HONDURAS,HN,HN-Film,91.1.5,A,,,Recommended for all audiences.
+HONDURAS,HN,HN-Film,91.1.6,B,,,Recommended for audiences aged 12 and above.
+HONDURAS,HN,HN-Film,91.1.7,C,,,Recommended for audiences aged 15 and above.
+HONDURAS,HN,HN-Film,91.1.8,D,,,Recommended for audiences aged 21 and above.
+HONDURAS,HN,HN-Film,91.1.9,E,,,Content not allowed in the country.
+CROATIA,HR,HR-HAVC,92.1.1,SU,,,Svi uzrasti
+CROATIA,HR,HR-HAVC,92.1.2,12,,,Not suitable for persons under 12
+CROATIA,HR,HR-HAVC,92.1.3,15,,,Not suitable for persons under 15
+CROATIA,HR,HR-HAVC,92.1.4,18,,,Not suitable for persons under 18
+HUNGARY,HU,HU-Film,54.1.1,KN,,,suitable for all (category I.)
+HUNGARY,HU,HU-Film,54.1.2,12,,,parental guidance suggested for children under 12. (category II.)
+HUNGARY,HU,HU-Film,54.1.3,16,,,not suitable for children under 16. (category III.)
+HUNGARY,HU,HU-Film,54.1.4,18,,,not suitable for people under 18. (category IV.)
+HUNGARY,HU,HU-Film,54.1.5,X,,,only for adults (category V.)
+HUNGARY,HU,HU-Film,54.1.6,6,,,not recommended for children under 6. (category II.)
+HUNGARY,HU,HU-PEGI,156.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+HUNGARY,HU,HU-PEGI,156.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+HUNGARY,HU,HU-PEGI,156.1.3,PEGI-7,PEGI 7,,PEGI 7
+HUNGARY,HU,HU-PEGI,156.1.4,PEGI-12,PEGI 12,,PEGI 12
+HUNGARY,HU,HU-PEGI,156.1.5,PEGI-16,PEGI 16,,PEGI 16
+HUNGARY,HU,HU-PEGI,156.1.6,PEGI-18,PEGI 18,,PEGI 18
+HUNGARY,HU,HU-PEGI,156.2.1,,,Language,Language
+HUNGARY,HU,HU-PEGI,156.2.2,,,Discrimination,Discrimination
+HUNGARY,HU,HU-PEGI,156.2.3,,,Drugs,Drugs
+HUNGARY,HU,HU-PEGI,156.2.4,,,Fear,Fear
+HUNGARY,HU,HU-PEGI,156.2.5,,,Gambling,Gambling
+HUNGARY,HU,HU-PEGI,156.2.6,,,Sex,Sex
+HUNGARY,HU,HU-PEGI,156.2.7,,,Violence,Violence
+HUNGARY,HU,HU-PEGI,156.2.8,,,Online gameplay,Online gameplay
+HUNGARY,HU,HU-PEGI,156.2.9,,,In-Game Purchases,In-Game Purchases
+HUNGARY,HU,HU-RCNOF,157.1.1,I,,,Programmes suitable regardless of age; no on-screen marking required; may be shown at any time.
+HUNGARY,HU,HU-RCNOF,157.1.2,II,,,"Not recommended under 6; may be shown at any time with the marking, but not among programmes aimed at under-6s."
+HUNGARY,HU,HU-RCNOF,157.1.3,III,,,"Not recommended under 12; may be shown at any time with the marking, except among programmes aimed at under-12s."
+HUNGARY,HU,HU-RCNOF,157.1.4,IV,,,Not recommended under 16; may be broadcast only between 21:00 and 05:00.
+HUNGARY,HU,HU-RCNOF,157.1.5,V,,,Not recommended under 18; may be broadcast only between 22:00 and 05:00.
+HUNGARY,HU,HU-RCNOF,157.1.6,VI,,,Programmes seriously harmful to minors (e.g. extreme violence); linear broadcast only with effective access control ensuring availability solely to adults.
+INDONESIA,ID,ID-LSF,60.1.1,SU,,,(Semua Umur): All ages
+INDONESIA,ID,ID-LSF,60.1.2,A,,,(Anak-anak): Children (3–12 years)
+INDONESIA,ID,ID-LSF,60.1.3,BO,,,BO (Bimbingan Orangtua): Parental Guidance (parental supervision is recommended for persons under 13 years)
+INDONESIA,ID,ID-LSF,60.1.4,R,,,Remaja): Teen (13–15 years and over)
+INDONESIA,ID,ID-LSF,60.1.5,D,,,(Dewasa): Mature (17 years and over)
+INDONESIA,ID,ID-LSF,60.1.6,13,,,For viewers aged 13 and over.
+INDONESIA,ID,ID-LSF,60.1.7,17,,,For viewers aged 17 and over.
+INDONESIA,ID,ID-LSF,60.1.8,21,,,For viewers aged 21 and over.
+IRELAND,IE,IE-IFCO,28.1,G,,,'A film classified as 'General' should be suitable for children of school going age.
+IRELAND,IE,IE-IFCO,28.2,PG,,,A film with a 'PG' cert may be watched by unaccompanied children of any age.
+IRELAND,IE,IE-IFCO,28.3,12A,,,Films classified in this category are considered to be suitable for those of twelve and upwards.
+IRELAND,IE,IE-IFCO,28.4,15A,,,Films classified in this category are considered to be suitable for those of fifteen and upwards.
+IRELAND,IE,IE-IFCO,28.5,16,,,Films classified in this category are considered to be suitable for persons of sixteen or over.
+IRELAND,IE,IE-IFCO,28.6,18,,,Adults only
+IRELAND,IE,IE-IFCO,28.7,12,,,appropriate for viewers of twelve and over
+IRELAND,IE,IE-IFCO,28.8,15,,,Fit for viewing by persons aged 15 YEARS OR MORE.
+IRELAND,IE,IE-IFCOF,158.1.1,G,General Audiences,,suitable for children of a school going age
+IRELAND,IE,IE-IFCOF,158.1.2,PG,Parental Guidance,,suitable for children aged eight and over
+IRELAND,IE,IE-IFCOF,158.1.3,12A,,,Suitable for children 12 years and over or younger children accompanied by an adult
+IRELAND,IE,IE-IFCOF,158.1.4,15A,,,appropriate for viewers of fifteen and over.
+IRELAND,IE,IE-IFCOF,158.1.5,16,,,suitable for persons of sixteen or over. Those under sixteen will not be admitted
+IRELAND,IE,IE-IFCOF,158.1.6,18,,,suitable for persons of eighteen or over. Those under eighteen will not be admitted
+IRELAND,IE,IE-IFCOF,158.2.1,,,V,V
+IRELAND,IE,IE-IFCOF,158.2.2,,,SC,SC
+IRELAND,IE,IE-IFCOF,158.2.3,,,L,L
+IRELAND,IE,IE-IFCOF,158.2.4,,,D,D
+IRELAND,IE,IE-IFCOF,158.2.5,,,Theme,Theme
+IRELAND,IE,IE-PEGI,159.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+IRELAND,IE,IE-PEGI,159.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+IRELAND,IE,IE-PEGI,159.1.3,PEGI-7,PEGI 7,,PEGI 7
+IRELAND,IE,IE-PEGI,159.1.4,PEGI-12,PEGI 12,,PEGI 12
+IRELAND,IE,IE-PEGI,159.1.5,PEGI-16,PEGI 16,,PEGI 16
+IRELAND,IE,IE-PEGI,159.1.6,PEGI-18,PEGI 18,,PEGI 18
+IRELAND,IE,IE-PEGI,159.2.1,,,Language,Language
+IRELAND,IE,IE-PEGI,159.2.2,,,Discrimination,Discrimination
+IRELAND,IE,IE-PEGI,159.2.3,,,Drugs,Drugs
+IRELAND,IE,IE-PEGI,159.2.4,,,Fear,Fear
+IRELAND,IE,IE-PEGI,159.2.5,,,Gambling,Gambling
+IRELAND,IE,IE-PEGI,159.2.6,,,Sex,Sex
+IRELAND,IE,IE-PEGI,159.2.7,,,Violence,Violence
+IRELAND,IE,IE-PEGI,159.2.8,,,Online gameplay,Online gameplay
+IRELAND,IE,IE-PEGI,159.2.9,,,In-Game Purchases,In-Game Purchases
+IRELAND,IE,IE-RTE,29.1,GA,General Audience,,A programme that would be acceptable to all ages and tastes.
+IRELAND,IE,IE-RTE,29.2,CH,Children,,a programme aimed specifically at children ages 5–10. May contain mild cartoon or fantasy violence.
+IRELAND,IE,IE-RTE,29.3,YA,Young Adult,,a programme aimed at an adolescent audience.
+IRELAND,IE,IE-RTE,29.4,PS,Parental Supervision,,a programme aimed at a mature audience (i.e.
+IRELAND,IE,IE-RTE,29.5,MA,Mature Audience,,"a typical ""post-watershed"" program which might contain scenes of strong sexual activity and heavy violence, or the dialogue might be"
+IRELAND,IE,IE-RTE,29.6,Ch,,,"a programme aimed specifically at children, i.e. the pre-teenage or very young teenage audience"
+ISRAEL,IL,IL-Film,93.1.1,ALL,,,Approved for all
+ISRAEL,IL,IL-Film,93.1.2,12,,,Approved from age 12
+ISRAEL,IL,IL-Film,93.1.3,14,,,Approved from age 14
+ISRAEL,IL,IL-Film,93.1.4,16,,,Approved from age 16
+ISRAEL,IL,IL-Film,93.1.5,18,,,Approved from age 18
+ISRAEL,IL,IL-PEGI,160.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+ISRAEL,IL,IL-PEGI,160.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+ISRAEL,IL,IL-PEGI,160.1.3,PEGI-7,PEGI 7,,PEGI 7
+ISRAEL,IL,IL-PEGI,160.1.4,PEGI-12,PEGI 12,,PEGI 12
+ISRAEL,IL,IL-PEGI,160.1.5,PEGI-16,PEGI 16,,PEGI 16
+ISRAEL,IL,IL-PEGI,160.1.6,PEGI-18,PEGI 18,,PEGI 18
+ISRAEL,IL,IL-PEGI,160.2.1,,,Language,Language
+ISRAEL,IL,IL-PEGI,160.2.2,,,Discrimination,Discrimination
+ISRAEL,IL,IL-PEGI,160.2.3,,,Drugs,Drugs
+ISRAEL,IL,IL-PEGI,160.2.4,,,Fear,Fear
+ISRAEL,IL,IL-PEGI,160.2.5,,,Gambling,Gambling
+ISRAEL,IL,IL-PEGI,160.2.6,,,Sex,Sex
+ISRAEL,IL,IL-PEGI,160.2.7,,,Violence,Violence
+ISRAEL,IL,IL-PEGI,160.2.8,,,Online gameplay,Online gameplay
+ISRAEL,IL,IL-PEGI,160.2.9,,,In-Game Purchases,In-Game Purchases
+INDIA,IN,IN-CBFC,74.1.1,U,,,Unrestricted Public Exhibition throughout India
+INDIA,IN,IN-CBFC,74.1.2,U/A 7+,,,Suitable for children aged 7 and above with parental guidance
+INDIA,IN,IN-CBFC,74.1.3,U/A 13+,,,Suitable for children aged 13 and above with parental guidance
+INDIA,IN,IN-CBFC,74.1.4,U/A 16+,,,Suitable for children aged 16 and above with parental guidance
+INDIA,IN,IN-CBFC,74.1.5,A,,,Public exhibition restricted to adults above 18 years only
+INDIA,IN,IN-CBFC,74.1.6,S,,,Exhibition to restricted audience such as doctors etc.
+INDIA,IN,IN-CBFC,74.1.7,UA7+,,,Unrestricted public exhibition but with a word of caution that Prental Discretion required for children below 7 years.
+INDIA,IN,IN-CBFC,74.1.8,UA13+,,,Unrestricted public exhibition but with a word of caution that Prental Discretion required for children below 13 years.
+INDIA,IN,IN-CBFC,74.1.9,UA16+,,,Unrestricted public exhibition but with a word of caution that Prental Discretion required for children below 16 years.
+INDIA,IN,IN-CBFC,74.1.10,UA,,,Unrestricted public exhibition but with a word of caution that Prental Discretion required for children below 12 years.
+INDIA,IN,IN-CFBC,56.1.1,U,,,"Unrestricted Public Exhibition throughout India,"
+INDIA,IN,IN-CFBC,56.1.2,U/A,,,Unrestricted public exhibition with parental guidance for children below the age of 12
+INDIA,IN,IN-CFBC,56.1.3,A,,,"Public exhibition restricted to adults above 18 years only,"
+INDIA,IN,IN-CFBC,56.1.4,S,,,Exhibition to restricted audience such as doctors etc.
+ICELAND,IS,IS-FRISK,94.1.1,14,,,This film is not suitable under 14 years
+ICELAND,IS,IS-FRISK,94.1.2,L,,,Picture This is allowed for all age groups
+ICELAND,IS,IS-FRISK,94.1.3,6,,,This photo is not suitable under 6 years
+ICELAND,IS,IS-FRISK,94.1.4,9,,,This photo is not suitable under 9 years
+ICELAND,IS,IS-FRISK,94.1.5,12,,,This picture is not suitable under 12 years
+ICELAND,IS,IS-FRISK,94.1.6,16,,,This photo is not suitable under 16 years
+ICELAND,IS,IS-FRISK,94.1.7,18,,,This photo is not suitable under 18 years
+ICELAND,IS,IS-FRISK,94.2.1,,,F,F
+ICELAND,IS,IS-FRISK,94.2.2,,,B,B
+ICELAND,IS,IS-FRISK,94.2.3,,,O,O
+ICELAND,IS,IS-FRISK,94.2.4,,,E,E
+ICELAND,IS,IS-FRISK,94.2.5,,,K,K
+ICELAND,IS,IS-FRISK,94.2.6,,,H,H
+ICELAND,IS,IS-PEGI,161.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+ICELAND,IS,IS-PEGI,161.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+ICELAND,IS,IS-PEGI,161.1.3,PEGI-7,PEGI 7,,PEGI 7
+ICELAND,IS,IS-PEGI,161.1.4,PEGI-12,PEGI 12,,PEGI 12
+ICELAND,IS,IS-PEGI,161.1.5,PEGI-16,PEGI 16,,PEGI 16
+ICELAND,IS,IS-PEGI,161.1.6,PEGI-18,PEGI 18,,PEGI 18
+ICELAND,IS,IS-PEGI,161.2.1,,,Language,Language
+ICELAND,IS,IS-PEGI,161.2.2,,,Discrimination,Discrimination
+ICELAND,IS,IS-PEGI,161.2.3,,,Drugs,Drugs
+ICELAND,IS,IS-PEGI,161.2.4,,,Fear,Fear
+ICELAND,IS,IS-PEGI,161.2.5,,,Gambling,Gambling
+ICELAND,IS,IS-PEGI,161.2.6,,,Sex,Sex
+ICELAND,IS,IS-PEGI,161.2.7,,,Violence,Violence
+ICELAND,IS,IS-PEGI,161.2.8,,,Online gameplay,Online gameplay
+ICELAND,IS,IS-PEGI,161.2.9,,,In-Game Purchases,In-Game Purchases
+ICELAND,IS,IS-SMAIS,55.1.1,L,,,Suitable for all
+ICELAND,IS,IS-SMAIS,55.1.2,7,,,Passed only for 7 and older
+ICELAND,IS,IS-SMAIS,55.1.3,12,,,Passed only for 12 and older
+ICELAND,IS,IS-SMAIS,55.1.4,14,,,Passed only for 14 and older
+ICELAND,IS,IS-SMAIS,55.1.5,16,,,Passed only for 16 and older
+ICELAND,IS,IS-SMAIS,55.1.6,18,,,Passed only for 18 and older
+ICELAND,IS,IS-SMAIS,55.1.7,6,,,This film is not suitable under 6 years (Kvikmyndaskodun).
+ICELAND,IS,IS-SMAIS,55.1.8,9,,,This film is not suitable under 9 years (Kvikmyndaskodun).
+ICELAND,IS,IS-SMAIS,55.2.1,,Violence,V,Violence content descriptor (Kvikmyndaskodun / Kijkwijzer-style).
+ICELAND,IS,IS-SMAIS,55.2.2,,Fear,F,Fear / scary content descriptor.
+ICELAND,IS,IS-SMAIS,55.2.3,,Sex,S,Sex content descriptor.
+ICELAND,IS,IS-SMAIS,55.2.4,,Discrimination,D,Discrimination content descriptor.
+ICELAND,IS,IS-SMAIS,55.2.5,,Drugs/alcohol,A,Drugs and/or alcohol content descriptor.
+ICELAND,IS,IS-SMAIS,55.2.6,,Strong language,L,Strong language content descriptor.
+ITALY,IT,IT-AGCOM,69.1.1,T,,,Film for everyone
+ITALY,IT,IT-AGCOM,69.1.2,VM6,,,Films prohibited to minors under 6 years
+ITALY,IT,IT-AGCOM,69.1.3,VM14,,,Films prohibited to minors under 14 years
+ITALY,IT,IT-AGCOM,69.1.4,VM18,,,Films prohibited to minors under 18 years
+ITALY,IT,IT-AGCOM,69.1.5,6+,,,Films not suitable for children under 6 years
+ITALY,IT,IT-AGCOM,69.1.6,10+,,,Films not suitable for children under 10 years
+ITALY,IT,IT-AGCOM,69.1.7,14+,,,Films prohibited to minors under 14 years
+ITALY,IT,IT-AGCOM,69.1.8,18+,,,Films prohibited to minors under 18 years
+ITALY,IT,IT-MBACT,68.1.1,T,,,Film for everyone
+ITALY,IT,IT-MBACT,68.1.2,VM6,,,Works not suitable for children under 6 years
+ITALY,IT,IT-MBACT,68.1.3,VM14,,,14 years
+ITALY,IT,IT-MBACT,68.1.4,VM18,,,18 years
+ITALY,IT,IT-MBACT,68.1.5,VM16,,,16 years
+ITALY,IT,IT-MBACT,68.1.6,VM10,,,10 anni
+ITALY,IT,IT-MBACT,68.2.1,,,V,V
+ITALY,IT,IT-MBACT,68.2.2,,,UA,UA
+ITALY,IT,IT-MBACT,68.2.3,,,AD,AD
+ITALY,IT,IT-MBACT,68.2.4,,,S,S
+ITALY,IT,IT-MBACT,68.2.5,,,L,L
+ITALY,IT,IT-MBACT,68.2.6,,,DO,DO
+ITALY,IT,IT-MIC,75.1.1,T,,,All Audiences
+ITALY,IT,IT-MIC,75.1.2,6+,,,Suitable for children aged 6 and older
+ITALY,IT,IT-MIC,75.1.3,10+,,,Suitable for children aged 10 and older
+ITALY,IT,IT-MIC,75.1.4,14+,,,Suitable for children aged 14 and older
+ITALY,IT,IT-MIC,75.1.5,18+,,,Public exhibition restricted to adults above 18 years only
+ITALY,IT,IT-PEGI,162.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+ITALY,IT,IT-PEGI,162.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+ITALY,IT,IT-PEGI,162.1.3,PEGI-7,PEGI 7,,PEGI 7
+ITALY,IT,IT-PEGI,162.1.4,PEGI-12,PEGI 12,,PEGI 12
+ITALY,IT,IT-PEGI,162.1.5,PEGI-16,PEGI 16,,PEGI 16
+ITALY,IT,IT-PEGI,162.1.6,PEGI-18,PEGI 18,,PEGI 18
+ITALY,IT,IT-PEGI,162.2.1,,,Language,Language
+ITALY,IT,IT-PEGI,162.2.2,,,Discrimination,Discrimination
+ITALY,IT,IT-PEGI,162.2.3,,,Drugs,Drugs
+ITALY,IT,IT-PEGI,162.2.4,,,Fear,Fear
+ITALY,IT,IT-PEGI,162.2.5,,,Gambling,Gambling
+ITALY,IT,IT-PEGI,162.2.6,,,Sex,Sex
+ITALY,IT,IT-PEGI,162.2.7,,,Violence,Violence
+ITALY,IT,IT-PEGI,162.2.8,,,Online gameplay,Online gameplay
+ITALY,IT,IT-PEGI,162.2.9,,,In-Game Purchases,In-Game Purchases
+ITALY,IT,IT-RAI,30.1,Green,,,All audiences allowed
+ITALY,IT,IT-RAI,30.2,Yellow,,,"Children allowed, but parental guidance is strongly advised."
+ITALY,IT,IT-RAI,30.3,Red,,,adults only.
+ITALY,IT,IT-RAI,30.4,VM14,,,No one under the age of 14 admitted
+JORDAN,JO,JO-MC-JO,95.1.1,G,General Audiences,,Parental guidance rating: G
+JORDAN,JO,JO-MC-JO,95.1.2,PG,,,Parental Guidance suggested
+JORDAN,JO,JO-MC-JO,95.1.3,PG13,,,Parental guidance suggested for children under 13.
+JORDAN,JO,JO-MC-JO,95.1.4,PG15,,,Parental guidance suggested for those under 15.
+JORDAN,JO,JO-MC-JO,95.1.5,15+,,,Viewing Restricted to those over 15.
+JORDAN,JO,JO-MC-JO,95.1.6,18+,,,Viewing Restricted to those over 18.
+JAPAN,JP,JP-CERO,31.1.1,A,Black,,All ages
+JAPAN,JP,JP-CERO,31.1.2,B,Green,,12 and over
+JAPAN,JP,JP-CERO,31.1.3,C,Blue,,15 and over
+JAPAN,JP,JP-CERO,31.1.4,D,Orange,,17 and over
+JAPAN,JP,JP-CERO,31.1.5,Z,Red,,18 and over
+JAPAN,JP,JP-CERO,31.2.1,,,Love,Romance or romantic content
+JAPAN,JP,JP-CERO,31.2.2,,,Sex,Sexual content
+JAPAN,JP,JP-CERO,31.2.3,,,Violence,Violence
+JAPAN,JP,JP-CERO,31.2.4,,,Surnatural,Horror or fear content
+JAPAN,JP,JP-CERO,31.2.5,,,Alcohol & Tobacco,Alcohol and smoking
+JAPAN,JP,JP-CERO,31.2.6,,,Gambling,Gambling
+JAPAN,JP,JP-CERO,31.2.7,,,Murder,Crime
+JAPAN,JP,JP-CERO,31.2.8,,,Drugs,Drug use
+JAPAN,JP,JP-CERO,31.2.9,,,Strong vocabulary,Language and other content
+JAPAN,JP,JP-EIRIN,70.1.1,G,,,Anybody can view
+JAPAN,JP,JP-EIRIN,70.1.2,PG12,,,Parental advice and guidance recommended for under 12 years old
+JAPAN,JP,JP-EIRIN,70.1.3,R15+,,,Viewing is prohibited for those under 15 years old
+JAPAN,JP,JP-EIRIN,70.1.4,R18+,,,Viewing is prohibited for those under 18 years old
+JAPAN,JP,JP-EIRIN,70.2.1,,,Language,Content advisory descriptor
+JAPAN,JP,JP-EIRIN,70.2.2,,,Sex,Sexual content
+JAPAN,JP,JP-EIRIN,70.2.3,,,Nudity,Content advisory descriptor
+JAPAN,JP,JP-EIRIN,70.2.4,,,Violence,Violence
+JAPAN,JP,JP-EIRIN,70.2.5,,,Horror,Content advisory descriptor
+JAPAN,JP,JP-EIRIN,70.2.6,,,Drugs,Drug use
+JAPAN,JP,JP-EIRIN,70.2.7,,,Crime,Crime
+KENYA,KE,KE-KFCB,96.1.1,G,General Exhibition,,Suitable for general family viewing; all ages
+KENYA,KE,KE-KFCB,96.1.2,PG,Parental Guidance Recommended,,Parental guidance; may unsettle children under 10
+KENYA,KE,KE-KFCB,96.1.3,16+,,,Not suitable for persons under the age of 16 years
+KENYA,KE,KE-KFCB,96.1.4,R,,,Restricted to persons aged 18 years and above
+KENYA,KE,KE-KFCB,96.1.5,GE,,,General Exhibition - suitable for general family viewing; all ages (KFCB).
+KENYA,KE,KE-KFCB,96.1.6,16,,,Unsuitable for persons under 16; legally restricted (KFCB).
+KENYA,KE,KE-KFCB,96.1.7,18,,,Adults only - no person under 18 admitted (KFCB).
+KENYA,KE,KE-KFCB,96.1.8,Restricted,Restricted/Banned,,Not approved for commercial screening; may offend public order/decency or national interest (KFCB).
+CAMBODIA,KH,KH-MCFA-KH,97.1.1,G,,,General Admission
+CAMBODIA,KH,KH-MCFA-KH,97.1.2,PG-13,,,Parental Guidance suggested for children under 13
+CAMBODIA,KH,KH-MCFA-KH,97.1.3,NC-15,,,No Children Admitted under the age of 15
+CAMBODIA,KH,KH-MCFA-KH,97.1.4,R-18,,,Restricted to 18 or older.
+"KOREA, REPUBLIC OF",KR,KR-KBS,32.1,All,,,Suitable for all ages
+"KOREA, REPUBLIC OF",KR,KR-KBS,32.2,7,,,Suitable for ages 7 and over
+"KOREA, REPUBLIC OF",KR,KR-KBS,32.3,12,,,Suitable for ages 12 and over
+"KOREA, REPUBLIC OF",KR,KR-KBS,32.4,15,,,Suitable for ages 15 and over
+"KOREA, REPUBLIC OF",KR,KR-KBS,32.5,19,,,This rating is for programs that are not recommended to those younger than 19.
+"KOREA, REPUBLIC OF",KR,KR-KCC,98.1.1,All,,,Parental guidance rating: All
+"KOREA, REPUBLIC OF",KR,KR-KCC,98.1.2,7+,,,Parental guidance rating: 7+
+"KOREA, REPUBLIC OF",KR,KR-KCC,98.1.3,12+,,,Parental guidance rating: 12+
+"KOREA, REPUBLIC OF",KR,KR-KCC,98.1.4,15+,,,Parental guidance rating: 15+
+"KOREA, REPUBLIC OF",KR,KR-KCC,98.1.5,19+,,,Parental guidance rating: 19+
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.1,All,,,Suitable for all ages
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.2,12+,,,Suitable for those aged 12 and over
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.3,15+,,,Suitable for those aged 15 and over
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.4,Teenager Restricted,,,Unsuitable for those aged under 18
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.5,Restricted,,,Suitable for those aged 18 and over
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.6,G,,,Video content that persons of all ages may watch
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.7,19+,,,No one under 19 is allowed to watch this Film
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.8,18+,,,Video content that juveniles may not watch
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.1.9,LIM,,,"Excessive sensuality, violence or social behaviour that may significantly harm human dignity, social values, good morals or public sentiment, requiring"
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.1,,,T,T
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.2,,,S,S
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.3,,,V,V
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.4,,,DL,DL
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.5,,,H,H
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.6,,,DR,DR
+"KOREA, REPUBLIC OF",KR,KR-KMRB,33.2.7,,,IR,IR
+KUWAIT,KW,KW-KCB,99.1.1,PG,,,Contains material unsuitable for children
+KUWAIT,KW,KW-KCB,99.1.2,G,,,Suitable for the general public
+KUWAIT,KW,KW-KCB,99.1.3,12+,,,Not suitable for under 12
+KUWAIT,KW,KW-KCB,99.1.4,13+,,,Not suitable for under 13
+KUWAIT,KW,KW-KCB,99.1.5,15+,,,Not suitable for under 15
+KUWAIT,KW,KW-KCB,99.1.6,18+,,,Not suitable for under 18
+KUWAIT,KW,KW-KCB,99.1.7,PG12,,,Adult accompaniment required for under 12 (2025).
+KUWAIT,KW,KW-KCB,99.1.8,PG15,,,Adult accompaniment required for under 15 (2025).
+KUWAIT,KW,KW-KCB,99.1.9,R15,,,15+ only (2025).
+KUWAIT,KW,KW-KCB,99.1.10,R18,,,18+ only (2025).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.1,K,,,Films intended for viewers of various ages
+KAZAKHSTAN,KZ,KZ-KCB,100.1.2,BA,,,Films permitted for exhibition to children aged 12 and over
+KAZAKHSTAN,KZ,KZ-KCB,100.1.3,B14,,,Films that children under 14 are recommended to watch with parents
+KAZAKHSTAN,KZ,KZ-KCB,100.1.4,E16,,,Films that viewers under 16 are recommended to watch with parents
+KAZAKHSTAN,KZ,KZ-KCB,100.1.5,E18,,,Films intended for viewers aged 18 and over
+KAZAKHSTAN,KZ,KZ-KCB,100.1.6,HA,,,Films intended only for viewers aged 21 and over
+KAZAKHSTAN,KZ,KZ-KCB,100.1.7,0-6,Under 6 years,,Films intended for children under 6 (Law on Cinematography).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.8,6+,From age 6,,From age 6 (Law on Cinematography).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.9,12+,From age 12,,From age 12 (Law on Cinematography).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.10,14+,From age 14,,From age 14 (Law on Cinematography).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.11,16+,From age 16,,From age 16 (Law on Cinematography).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.12,18+,From age 18,,From age 18 (Law on Cinematography).
+KAZAKHSTAN,KZ,KZ-KCB,100.1.13,21+,From age 21,,From age 21; restricted exhibition hours (Law on Cinematography).
+LEBANON,LB,LB-LCB,101.1.1,PG,,,Contains material unsuitable for children
+LEBANON,LB,LB-LCB,101.1.2,G,,,Suitable for the general public
+LEBANON,LB,LB-LCB,101.1.3,PG13,,,Not suitable for under 13
+LEBANON,LB,LB-LCB,101.1.4,PG16,,,Not suitable for under 16
+LEBANON,LB,LB-LCB,101.1.5,18+,,,Adults only
+LEBANON,LB,LB-LCB,101.1.6,R21,,,Restricted 21 – Suitable for adults aged 21 and above
+LITHUANIA,LT,LT-LKC,102.1.1,V,,,For viewers of various ages (no age restriction).
+LITHUANIA,LT,LT-LKC,102.1.2,N-7,,,For viewers aged 7 and over; younger viewers admitted only with an accompanying adult.
+LITHUANIA,LT,LT-LKC,102.1.3,N-13,,,Children aged 7-12 require adult accompaniment
+LITHUANIA,LT,LT-LKC,102.1.4,N-16,,,For viewers aged 16 and over.
+LITHUANIA,LT,LT-LKC,102.1.5,N-18,,,For adults aged 18 and over.
+LITHUANIA,LT,LT-PEGI,163.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+LITHUANIA,LT,LT-PEGI,163.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+LITHUANIA,LT,LT-PEGI,163.1.3,PEGI-7,PEGI 7,,PEGI 7
+LITHUANIA,LT,LT-PEGI,163.1.4,PEGI-12,PEGI 12,,PEGI 12
+LITHUANIA,LT,LT-PEGI,163.1.5,PEGI-16,PEGI 16,,PEGI 16
+LITHUANIA,LT,LT-PEGI,163.1.6,PEGI-18,PEGI 18,,PEGI 18
+LITHUANIA,LT,LT-PEGI,163.2.1,,,Language,Language
+LITHUANIA,LT,LT-PEGI,163.2.2,,,Discrimination,Discrimination
+LITHUANIA,LT,LT-PEGI,163.2.3,,,Drugs,Drugs
+LITHUANIA,LT,LT-PEGI,163.2.4,,,Fear,Fear
+LITHUANIA,LT,LT-PEGI,163.2.5,,,Gambling,Gambling
+LITHUANIA,LT,LT-PEGI,163.2.6,,,Sex,Sex
+LITHUANIA,LT,LT-PEGI,163.2.7,,,Violence,Violence
+LITHUANIA,LT,LT-PEGI,163.2.8,,,Online gameplay,Online gameplay
+LITHUANIA,LT,LT-PEGI,163.2.9,,,In-Game Purchases,In-Game Purchases
+LUXEMBOURG,LU,LU-ALIA,76.1,EA,,,Films accessible to all ages
+LUXEMBOURG,LU,LU-ALIA,76.2,6,,,Accessible to persons aged 6 and over
+LUXEMBOURG,LU,LU-ALIA,76.3,12,,,Accessible to persons aged 12 and over
+LUXEMBOURG,LU,LU-ALIA,76.4,16,,,Accessible to persons aged 16 and over
+LUXEMBOURG,LU,LU-ALIA,76.5,18,,,Accessible to persons aged 18 and over
+LUXEMBOURG,LU,LU-CSCF,164.1.1,T,,,Film accessible to all
+LUXEMBOURG,LU,LU-CSCF,164.1.2,A,Tous,,Legacy: film accessible to all (Tous).
+LUXEMBOURG,LU,LU-CSCF,164.1.3,6,,,Film accessible to persons aged 6 and over
+LUXEMBOURG,LU,LU-CSCF,164.1.4,12,,,Film accessible to persons aged 12 and over
+LUXEMBOURG,LU,LU-CSCF,164.1.5,16,,,Film accessible to persons aged 16 and over
+LUXEMBOURG,LU,LU-CSCF,164.1.6,18,,,Film accessible to persons aged 18 and over
+LUXEMBOURG,LU,LU-PEGI,165.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+LUXEMBOURG,LU,LU-PEGI,165.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+LUXEMBOURG,LU,LU-PEGI,165.1.3,PEGI-7,PEGI 7,,PEGI 7
+LUXEMBOURG,LU,LU-PEGI,165.1.4,PEGI-12,PEGI 12,,PEGI 12
+LUXEMBOURG,LU,LU-PEGI,165.1.5,PEGI-16,PEGI 16,,PEGI 16
+LUXEMBOURG,LU,LU-PEGI,165.1.6,PEGI-18,PEGI 18,,PEGI 18
+LUXEMBOURG,LU,LU-PEGI,165.2.1,,,Language,Language
+LUXEMBOURG,LU,LU-PEGI,165.2.2,,,Discrimination,Discrimination
+LUXEMBOURG,LU,LU-PEGI,165.2.3,,,Drugs,Drugs
+LUXEMBOURG,LU,LU-PEGI,165.2.4,,,Fear,Fear
+LUXEMBOURG,LU,LU-PEGI,165.2.5,,,Gambling,Gambling
+LUXEMBOURG,LU,LU-PEGI,165.2.6,,,Sex,Sex
+LUXEMBOURG,LU,LU-PEGI,165.2.7,,,Violence,Violence
+LUXEMBOURG,LU,LU-PEGI,165.2.8,,,Online gameplay,Online gameplay
+LUXEMBOURG,LU,LU-PEGI,165.2.9,,,In-Game Purchases,In-Game Purchases
+LATVIA,LV,LV-NCC,61.1.1,U,,,rated for all ages (added in July 2007).
+LATVIA,LV,LV-NCC,61.1.2,7+,,,Not recommended until 7
+LATVIA,LV,LV-NCC,61.1.3,12+,,,Not recommended until 12
+LATVIA,LV,LV-NCC,61.1.4,16+,,,Not recommended until 16
+LATVIA,LV,LV-NCC,61.1.5,18+ (blue),,,Not recommended until 18
+LATVIA,LV,LV-NCC,61.1.6,18+ (red),,,Prohibited for minors
+LATVIA,LV,LV-NKC-LV,166.1.1,U,,,Universal audience - film intended for persons of all ages.
+LATVIA,LV,LV-NKC-LV,166.1.2,7+,,,The film is intended for persons aged at least 7
+LATVIA,LV,LV-NKC-LV,166.1.3,12+,,,The film is intended for persons aged at least 12
+LATVIA,LV,LV-NKC-LV,166.1.4,16+,,,The film is intended for persons aged at least 16
+LATVIA,LV,LV-NKC-LV,166.1.5,18+,,,The film is not intended for a minor.
+LATVIA,LV,LV-PEGI,167.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+LATVIA,LV,LV-PEGI,167.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+LATVIA,LV,LV-PEGI,167.1.3,PEGI-7,PEGI 7,,PEGI 7
+LATVIA,LV,LV-PEGI,167.1.4,PEGI-12,PEGI 12,,PEGI 12
+LATVIA,LV,LV-PEGI,167.1.5,PEGI-16,PEGI 16,,PEGI 16
+LATVIA,LV,LV-PEGI,167.1.6,PEGI-18,PEGI 18,,PEGI 18
+LATVIA,LV,LV-PEGI,167.2.1,,,Language,Language
+LATVIA,LV,LV-PEGI,167.2.2,,,Discrimination,Discrimination
+LATVIA,LV,LV-PEGI,167.2.3,,,Drugs,Drugs
+LATVIA,LV,LV-PEGI,167.2.4,,,Fear,Fear
+LATVIA,LV,LV-PEGI,167.2.5,,,Gambling,Gambling
+LATVIA,LV,LV-PEGI,167.2.6,,,Sex,Sex
+LATVIA,LV,LV-PEGI,167.2.7,,,Violence,Violence
+LATVIA,LV,LV-PEGI,167.2.8,,,Online gameplay,Online gameplay
+LATVIA,LV,LV-PEGI,167.2.9,,,In-Game Purchases,In-Game Purchases
+MOROCCO,MA,MA-FCB,62.1.1,U,,,General viewing for all ages.
+MOROCCO,MA,MA-FCB,62.1.2,PG13,,,Parental guidance is suggested for viewers under 13
+MOROCCO,MA,MA-FCB,62.1.3,18,,,For aged 18 and above only
+MOROCCO,MA,MA-FCB,62.1.4,P12,,,Parental guidance required for audiences under 12
+MOROCCO,MA,MA-FCB,62.1.5,13,,,For audiences aged 13 and above
+MOROCCO,MA,MA-FCB,62.1.6,16,,,For audiences aged 16 and above
+MACAO,MO,MO-CCE,168.1.1,A,,,For all audiences
+MACAO,MO,MO-CCE,168.1.2,M/3,,,Suitable only for ages 3 and over
+MACAO,MO,MO-CCE,168.1.3,M/4,,,Suitable for all audiences.
+MACAO,MO,MO-CCE,168.1.4,M/6,,,Passed for viewers aged 6 and older.
+MACAO,MO,MO-CCE,168.1.5,M/12,,,suitable for children aged 12 and above; children under 12 may be admitted if accompanied by an adult.
+MACAO,MO,MO-CCE,168.1.6,M/14,,,Suitable only for ages 14 and over
+MACAO,MO,MO-CCE,168.1.7,M/16,,,suitable for children aged 16 and above; children under 16 may be admitted if accompanied by an adult.
+MACAO,MO,MO-CCE,168.1.8,M/18,,,Passed for viewers aged 18 and older.
+MACAO,MO,MO-CCE,168.1.9,M/18-P,,,Ages 18 and over; pornographic content
+MALTA,MT,MT-MCCAA,63.1.1,U,Universal,,General viewing for all ages.
+MALTA,MT,MT-MCCAA,63.1.2,PG,Parental Guidance,,Suitable for ages 12 and over
+MALTA,MT,MT-MCCAA,63.1.3,12,,,Suitable only for persons 12 years and older. No one under this age is admitted.
+MALTA,MT,MT-MCCAA,63.1.4,14,,,Suitable only for persons 14 years and older. No one under this age is admitted.
+MALTA,MT,MT-MCCAA,63.1.5,15,,,Suitable only for persons 15 years and older. No one under this age is admitted.
+MALTA,MT,MT-MCCAA,63.1.6,16,,,Suitable only for persons 16 years and older. No one under this age is admitted.
+MALTA,MT,MT-MCCAA,63.1.7,18,,,Suitable only for persons 18 years and older. No one under this age is admitted.
+MALTA,MT,MT-MCCAA,63.1.8,12A,,,Suitable for persons of 12 years and over. Persons younger than 12 may attend only when accompanied by an adult.
+MALTA,MT,MT-PEGI,169.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+MALTA,MT,MT-PEGI,169.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+MALTA,MT,MT-PEGI,169.1.3,PEGI-7,PEGI 7,,PEGI 7
+MALTA,MT,MT-PEGI,169.1.4,PEGI-12,PEGI 12,,PEGI 12
+MALTA,MT,MT-PEGI,169.1.5,PEGI-16,PEGI 16,,PEGI 16
+MALTA,MT,MT-PEGI,169.1.6,PEGI-18,PEGI 18,,PEGI 18
+MALTA,MT,MT-PEGI,169.2.1,,,Language,Language
+MALTA,MT,MT-PEGI,169.2.2,,,Discrimination,Discrimination
+MALTA,MT,MT-PEGI,169.2.3,,,Drugs,Drugs
+MALTA,MT,MT-PEGI,169.2.4,,,Fear,Fear
+MALTA,MT,MT-PEGI,169.2.5,,,Gambling,Gambling
+MALTA,MT,MT-PEGI,169.2.6,,,Sex,Sex
+MALTA,MT,MT-PEGI,169.2.7,,,Violence,Violence
+MALTA,MT,MT-PEGI,169.2.8,,,Online gameplay,Online gameplay
+MALTA,MT,MT-PEGI,169.2.9,,,In-Game Purchases,In-Game Purchases
+MALDIVES,MV,MV-NBC,34.1.1,G,General; Green,,Suitable for all ages
+MALDIVES,MV,MV-NBC,34.1.2,12+,,,Ages 12 and above
+MALDIVES,MV,MV-NBC,34.1.3,15+,,,Suitable for ages 15 and above
+MALDIVES,MV,MV-NBC,34.1.4,18+,,,Suitable for ages 18 and above
+MALDIVES,MV,MV-NBC,34.1.5,PU,,,For Professional Use Only
+MALDIVES,MV,MV-NBC,34.1.6,PG,,,Parental Guidance
+MALDIVES,MV,MV-NBC,34.1.7,18+R,,,Restricted; ages 18 and above
+MALDIVES,MV,MV-NBC,34.2.1,,,Violence,Contains violence
+MALDIVES,MV,MV-NBC,34.2.2,,,Sexual acts,Contains sexual acts
+MALDIVES,MV,MV-NBC,34.2.3,,,Scary,Contains scary content
+MALDIVES,MV,MV-NBC,34.2.4,,,Nudity,Contains nudity
+MALDIVES,MV,MV-NBC,34.2.5,,,Drugs abuse,Contains drug abuse
+MALDIVES,MV,MV-NBC,34.2.6,,,Harshness of language,Contains harsh language
+MALDIVES,MV,MV-NBC,34.2.7,,,Religion,Contains religious content
+MEXICO,MX,MX-RTC,35.1.1,AA,,,Understandable for children under 7.
+MEXICO,MX,MX-RTC,35.1.2,A,,,For all audiences.
+MEXICO,MX,MX-RTC,35.1.3,B,,,For teenagers (ages 12 and older) and adults
+MEXICO,MX,MX-RTC,35.1.4,B15,,,For ages 15 and older preferably in presence of supervising adults
+MEXICO,MX,MX-RTC,35.1.5,C,,,For ages 18 and above
+MEXICO,MX,MX-RTC,35.1.6,D,,,"For ages 18 and above, strictly"
+MEXICO,MX,MX-RTC,35.2.1,,,Violence,Contains violence
+MEXICO,MX,MX-RTC,35.2.2,,,Sexuality,Contains sexuality
+MEXICO,MX,MX-RTC,35.2.3,,,Language,Contains strong or coarse language
+MEXICO,MX,MX-RTC,35.2.4,,,Drugs and aclohol,Addiction-related content
+MALAYSIA,MY,MY-FCBM,103.1.1,U,,,This category is for viewing by all walks of life without age limit
+MALAYSIA,MY,MY-FCBM,103.1.2,P12,,,Viewers under 12 years of age need parental/guardian supervision while viewing.
+MALAYSIA,MY,MY-FCBM,103.1.3,P13,,,Viewers under 13 years of age need parental/guardian supervision while viewing.
+MALAYSIA,MY,MY-FCBM,103.1.4,13,,,aged 13 and above
+MALAYSIA,MY,MY-FCBM,103.1.5,16,,,aged 16 and above
+MALAYSIA,MY,MY-FCBM,103.1.6,18,,,aged 18 and above
+MALAYSIA,MY,MY-FCBM,103.1.7,18SX,,,"Sexual Content – Film contains sex scenes, nudity and/or sexual dialogues/references that people may find objectionable."
+MALAYSIA,MY,MY-FCBM,103.1.8,18PA,,,"Strong Religious or Political Elements – Film contains elements which include religious, social or political aspects that people may find"
+MALAYSIA,MY,MY-FCBM,103.1.9,18SG,,,"Graphic Violence and Horror/Terror – Film contains strong violence, gore or horror/terror that people may find objectionable."
+MALAYSIA,MY,MY-FCBM,103.1.10,18PL,,,Film may contain a mixture of objectionable content from two or more categories.
+NIGERIA,NG,NG-NFVCB,36.1.1,G,General,,The content is considered by the board to be suitable for viewing by persons of all ages.
+NIGERIA,NG,NG-NFVCB,36.1.2,PG,Parental Guidance,,"the themes or content of the film may not, in the opinion of the board, be suitable for all children."
+NIGERIA,NG,NG-NFVCB,36.1.3,12A,,,Suitable for ages 12 and over
+NIGERIA,NG,NG-NFVCB,36.1.4,15,,,Suitable for viewing by persons over 15 years of age
+NIGERIA,NG,NG-NFVCB,36.1.5,18,,,Suitable for viewing by persons over 18 years of ages
+NIGERIA,NG,NG-NFVCB,36.1.6,RE,,,not suitable for viewing by persons under 18 years of age with certain sensitvities to classification criteria
+NIGERIA,NG,NG-NFVCB,36.1.7,12,,,Suitable for viewing by persons 12 years of age or older
+NIGERIA,NG,NG-NFVCB,36.2.1,,,Violence,Contains violence
+NIGERIA,NG,NG-NFVCB,36.2.2,,,Sex,Contains sexual content
+NIGERIA,NG,NG-NFVCB,36.2.3,,,Coarse language,Content advisory: Coarse language
+NIGERIA,NG,NG-NFVCB,36.2.4,,,Strong themes,Content advisory: Strong themes
+NIGERIA,NG,NG-NFVCB,36.2.5,,,Horror or ritual scenes,Content advisory: Horror or ritual scenes
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.1,AL,,,Not harmful / all ages.
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.2,6,,,Possibly harmful for children under 6.
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.3,9,,,Possibly harmful for children under 9.
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.4,12,,,Possibly harmful for children under 12.
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.5,14,14 jaar,,Possibly harmful for children under 14.
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.6,16,,,Possibly harmful for children under 16.
+NETHERLANDS,NL,NL-Kijkwijzer,170.1.7,18,18 jaar,,Possibly harmful for children under 18.
+NETHERLANDS,NL,NL-Kijkwijzer,170.2.1,,,G,G
+NETHERLANDS,NL,NL-Kijkwijzer,170.2.2,,,A,A
+NETHERLANDS,NL,NL-Kijkwijzer,170.2.3,,,S,S
+NETHERLANDS,NL,NL-Kijkwijzer,170.2.4,,,T,T
+NETHERLANDS,NL,NL-Kijkwijzer,170.2.5,,,D,D
+NETHERLANDS,NL,NL-Kijkwijzer,170.2.6,,,H,H
+NETHERLANDS,NL,NL-NICAM,37.1.1,AL,,,Suitable for all ages
+NETHERLANDS,NL,NL-NICAM,37.1.2,6,,,Not recommended for viewers younger than 6 years
+NETHERLANDS,NL,NL-NICAM,37.1.3,9,,,Not recommended for viewers younger than 9 years
+NETHERLANDS,NL,NL-NICAM,37.1.4,12,,,Not recommended for viewers younger than 12 years
+NETHERLANDS,NL,NL-NICAM,37.1.5,16,,,Movie shops/cinemas aren't allowed to show these movies to people younger than 16 years
+NETHERLANDS,NL,NL-NICAM,37.1.6,14,,,Not recommended for viewers younger than 14 years
+NETHERLANDS,NL,NL-NICAM,37.1.7,18,,,Movie shops/cinemas aren't allowed to show these movies to people younger than 18 years
+NETHERLANDS,NL,NL-NICAM,37.2.1,,,Violence,Contains violence
+NETHERLANDS,NL,NL-NICAM,37.2.2,,,Sex,Contains sexual content
+NETHERLANDS,NL,NL-NICAM,37.2.3,,,Scary,Contains scary content
+NETHERLANDS,NL,NL-NICAM,37.2.4,,,Discrimination,Contains discrimination
+NETHERLANDS,NL,NL-NICAM,37.2.5,,,Drugs & alcohol,Content advisory: Drugs & alcohol
+NETHERLANDS,NL,NL-NICAM,37.2.6,,,Bad language,Content advisory: Bad language
+NETHERLANDS,NL,NL-PEGI,171.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+NETHERLANDS,NL,NL-PEGI,171.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+NETHERLANDS,NL,NL-PEGI,171.1.3,PEGI-7,PEGI 7,,PEGI 7
+NETHERLANDS,NL,NL-PEGI,171.1.4,PEGI-12,PEGI 12,,PEGI 12
+NETHERLANDS,NL,NL-PEGI,171.1.5,PEGI-16,PEGI 16,,PEGI 16
+NETHERLANDS,NL,NL-PEGI,171.1.6,PEGI-18,PEGI 18,,PEGI 18
+NETHERLANDS,NL,NL-PEGI,171.2.1,,,Language,Language
+NETHERLANDS,NL,NL-PEGI,171.2.2,,,Discrimination,Discrimination
+NETHERLANDS,NL,NL-PEGI,171.2.3,,,Drugs,Drugs
+NETHERLANDS,NL,NL-PEGI,171.2.4,,,Fear,Fear
+NETHERLANDS,NL,NL-PEGI,171.2.5,,,Gambling,Gambling
+NETHERLANDS,NL,NL-PEGI,171.2.6,,,Sex,Sex
+NETHERLANDS,NL,NL-PEGI,171.2.7,,,Violence,Violence
+NETHERLANDS,NL,NL-PEGI,171.2.8,,,Online gameplay,Online gameplay
+NETHERLANDS,NL,NL-PEGI,171.2.9,,,In-Game Purchases,In-Game Purchases
+NORWAY,NO,NO-Medietilsynet,38.1,All,,,For all
+NORWAY,NO,NO-Medietilsynet,38.2,7,,,7 and older or from 4 in presence of an accompanying adult
+NORWAY,NO,NO-Medietilsynet,38.3,11,,,11 and older or from 8 in presence of an accompanying adult
+NORWAY,NO,NO-Medietilsynet,38.4,15,,,"15 and older, not under 12, above 12 in presence of an accompanying adult"
+NORWAY,NO,NO-Medietilsynet,38.5,18,,,Not under 18
+NORWAY,NO,NO-Medietilsynet,38.6,6,,,6 and older
+NORWAY,NO,NO-Medietilsynet,38.7,9,,,9 and older
+NORWAY,NO,NO-Medietilsynet,38.8,12,,,12 and older
+NORWAY,NO,NO-Medietilsynet,38.9,A,,,Det er ikkje berre barnefilmar som får merkelappen tillaten for alle.
+NORWAY,NO,NO-PEGI,172.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+NORWAY,NO,NO-PEGI,172.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+NORWAY,NO,NO-PEGI,172.1.3,PEGI-7,PEGI 7,,PEGI 7
+NORWAY,NO,NO-PEGI,172.1.4,PEGI-12,PEGI 12,,PEGI 12
+NORWAY,NO,NO-PEGI,172.1.5,PEGI-16,PEGI 16,,PEGI 16
+NORWAY,NO,NO-PEGI,172.1.6,PEGI-18,PEGI 18,,PEGI 18
+NORWAY,NO,NO-PEGI,172.2.1,,,Language,Language
+NORWAY,NO,NO-PEGI,172.2.2,,,Discrimination,Discrimination
+NORWAY,NO,NO-PEGI,172.2.3,,,Drugs,Drugs
+NORWAY,NO,NO-PEGI,172.2.4,,,Fear,Fear
+NORWAY,NO,NO-PEGI,172.2.5,,,Gambling,Gambling
+NORWAY,NO,NO-PEGI,172.2.6,,,Sex,Sex
+NORWAY,NO,NO-PEGI,172.2.7,,,Violence,Violence
+NORWAY,NO,NO-PEGI,172.2.8,,,Online gameplay,Online gameplay
+NORWAY,NO,NO-PEGI,172.2.9,,,In-Game Purchases,In-Game Purchases
+NEW ZEALAND,NZ,NZ-OFLC,39.1,G,General,,Suitable for general audiences (awarded by the Film and Video Labelling Body and the Office of Film and Literature Classification)
+NEW ZEALAND,NZ,NZ-OFLC,39.2,PG,Parental Guidance,,Parental guidance recommended
+NEW ZEALAND,NZ,NZ-OFLC,39.3,M,Mature,,Suitable for ages 16 and over
+NEW ZEALAND,NZ,NZ-OFLC,39.4,R13,,,Suitable to persons 13 years of age and over (awarded by the Office of Film and Literature Classification only)
+NEW ZEALAND,NZ,NZ-OFLC,39.5,R15,,,Suitable to persons 15 years of age and over (awarded by the Office of Film and Literature Classification only)
+NEW ZEALAND,NZ,NZ-OFLC,39.6,R16,,,Suitable to persons 16 years of age and over (awarded by the Office of Film and Literature Classification only)
+NEW ZEALAND,NZ,NZ-OFLC,39.7,R18,,,Suitable to persons 18 years of age and over (awarded by the Office of Film and Literature Classification only)
+NEW ZEALAND,NZ,NZ-OFLC,39.8,R,Restricted,,"Restricted to a particular class of persons, or for particular purposes, or both, specified by the Office of Film and"
+NEW ZEALAND,NZ,NZ-OFLC,39.9,13,,,Unsuitable for Audiences under 13 years of age.
+NEW ZEALAND,NZ,NZ-OFLC,39.10,16,,,Unsuitable for Audiences under 16 years of age.
+NEW ZEALAND,NZ,NZ-OFLC,39.11,18,,,Unsuitable for Audiences under 18 years of age.
+NEW ZEALAND,NZ,NZ-OFLC,39.12,RP13,,,Suitable for ages 18 and over
+NEW ZEALAND,NZ,NZ-OFLC,39.13,RP16,,,Suitable for ages 18 and over
+NEW ZEALAND,NZ,NZ-OFLC,39.14,RP18,,,"It is illegal to sell, hire, show or give a film or game with an age restricted label to anyone"
+PERU,PE,PE-Film,104.1.1,PT,,,suitable for all audiences
+PERU,PE,PE-Film,104.1.2,PG,,,parental guidance advised
+PERU,PE,PE-Film,104.1.3,14,,,contains violence and language; children under 14 admitted only with an adult
+PERU,PE,PE-Film,104.1.4,18,,,"contains extreme violence, strong language, pornography or drug abuse; children under 18 admitted only with an adult"
+PERU,PE,PE-Film,104.1.5,APT,,,Suitable for all (common public form of PT).
+PERU,PE,PE-Film,104.1.6,+14,,,Not recommended under 14 / ages 14 and over.
+PERU,PE,PE-Film,104.1.7,+18,,,Restricted / ages 18 and over.
+PHILIPPINES,PH,PH-MTRCB,40.1.1,G,,,General Patronage. All ages admitted.
+PHILIPPINES,PH,PH-MTRCB,40.1.2,PG-13,,,Viewers below 13 years old must be accompanied by a parent or an adult.
+PHILIPPINES,PH,PH-MTRCB,40.1.3,R-13,,,Only those who are 13 and above may view an “R-13” film.
+PHILIPPINES,PH,PH-MTRCB,40.1.4,R-18,,,Only those who are 13 and above may view an “R-13” film.
+PHILIPPINES,PH,PH-MTRCB,40.1.5,PG,,,Viewers below 13 years old must be accompanied by a parent or an adult.
+PHILIPPINES,PH,PH-MTRCB,40.1.6,R-16,,,Only those who are 16 and above may view an R-16 film.
+PHILIPPINES,PH,PH-MTRCB,40.1.7,X,,,Not for public exhibition.
+PHILIPPINES,PH,PH-MTRCB,40.1.8,G-TV,,,Suitable for all ages
+PHILIPPINES,PH,PH-MTRCB,40.1.9,PG-TV,,,Parental guidance recommended
+PHILIPPINES,PH,PH-MTRCB,40.1.10,SPG,,,Parental guidance recommended
+PHILIPPINES,PH,PH-MTRCB,40.1.11,R13,,,Only viewers who are thirteen (13) years old and above can be admitted into an “R-13” film.
+PHILIPPINES,PH,PH-MTRCB,40.1.12,R16,,,"A film classified as “R-16” must, in the judgment of the Board, meet the following criteria: 1."
+PHILIPPINES,PH,PH-MTRCB,40.1.13,R18,,,Only viewers who are eighteen (18) years old and above can be admitted into an “R-18” film.
+PHILIPPINES,PH,PH-MTRCB,40.2.1,,,THEME,THEME
+PHILIPPINES,PH,PH-MTRCB,40.2.2,,,LANG,LANG
+POLAND,PL,PL-NBC-PL,173.1.1,I,All / I,,Broadcast without age or time restrictions
+POLAND,PL,PL-NBC-PL,173.1.2,II,7 / II,,For minors from age 7; broadcast without time restrictions
+POLAND,PL,PL-NBC-PL,173.1.3,III,12 / III,,For minors from age 12; broadcast without time restrictions
+POLAND,PL,PL-NBC-PL,173.1.4,IV,16 / IV,,For minors from age 16; broadcast after 20:00.
+POLAND,PL,PL-NBC-PL,173.1.5,18+,inne przekazy dozwolone od lat 18,,Content permitted from age 18; must be labelled throughout broadcast (and may carry additional P/S/W/N content symbols).
+POLAND,PL,PL-PEGI,174.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+POLAND,PL,PL-PEGI,174.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+POLAND,PL,PL-PEGI,174.1.3,PEGI-7,PEGI 7,,PEGI 7
+POLAND,PL,PL-PEGI,174.1.4,PEGI-12,PEGI 12,,PEGI 12
+POLAND,PL,PL-PEGI,174.1.5,PEGI-16,PEGI 16,,PEGI 16
+POLAND,PL,PL-PEGI,174.1.6,PEGI-18,PEGI 18,,PEGI 18
+POLAND,PL,PL-PEGI,174.2.1,,,Language,Language
+POLAND,PL,PL-PEGI,174.2.2,,,Discrimination,Discrimination
+POLAND,PL,PL-PEGI,174.2.3,,,Drugs,Drugs
+POLAND,PL,PL-PEGI,174.2.4,,,Fear,Fear
+POLAND,PL,PL-PEGI,174.2.5,,,Gambling,Gambling
+POLAND,PL,PL-PEGI,174.2.6,,,Sex,Sex
+POLAND,PL,PL-PEGI,174.2.7,,,Violence,Violence
+POLAND,PL,PL-PEGI,174.2.8,,,Online gameplay,Online gameplay
+POLAND,PL,PL-PEGI,174.2.9,,,In-Game Purchases,In-Game Purchases
+POLAND,PL,PL-RTP,41.1,G,,,For all audiences
+POLAND,PL,PL-RTP,41.2,7,,,For persons of age 10 and above. Parental Guidance is suggested.
+POLAND,PL,PL-RTP,41.3,12,,,For persons of age 12 and above. Parental Guidance is suggested.
+POLAND,PL,PL-RTP,41.4,16,,,For persons of age 16 and above.
+POLAND,PL,PL-RTP,41.5,R,,,Adults only (18 and over)
+POLAND,PL,PL-RTP,41.6,BO,,,For all audiences
+POLAND,PL,PL-RTP,41.7,18,,,Adults only (18 and over)
+PORTUGAL,PT,PT-CCE,42.1,M/4,,,For persons of age 4 and above
+PORTUGAL,PT,PT-CCE,42.2,M/6,,,For persons of age 6 and above
+PORTUGAL,PT,PT-CCE,42.3,M/12,,,For persons of age 12 and above
+PORTUGAL,PT,PT-CCE,42.4,M/16,,,For persons of age 16 and above
+PORTUGAL,PT,PT-CCE,42.5,M/18,,,For persons of age 18 and above
+PORTUGAL,PT,PT-CCE,42.6,M/18-P,,,Restricted to adults (18+) due to explicit/graphic content
+PORTUGAL,PT,PT-CCE,42.7,De Qualidade,,,"Of quality from an artistic, thematic, pedagogic or technical realisation perspective"
+PORTUGAL,PT,PT-CCE,42.8,A,,,Suitable for all audiences
+PORTUGAL,PT,PT-CCE,42.9,M/3,,,For persons of age 3 and above
+PORTUGAL,PT,PT-CCE,42.10,M/14,,,For persons of age 14 and above
+PORTUGAL,PT,PT-PEGI,175.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+PORTUGAL,PT,PT-PEGI,175.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+PORTUGAL,PT,PT-PEGI,175.1.3,PEGI-7,PEGI 7,,PEGI 7
+PORTUGAL,PT,PT-PEGI,175.1.4,PEGI-12,PEGI 12,,PEGI 12
+PORTUGAL,PT,PT-PEGI,175.1.5,PEGI-16,PEGI 16,,PEGI 16
+PORTUGAL,PT,PT-PEGI,175.1.6,PEGI-18,PEGI 18,,PEGI 18
+PORTUGAL,PT,PT-PEGI,175.2.1,,,Language,Language
+PORTUGAL,PT,PT-PEGI,175.2.2,,,Discrimination,Discrimination
+PORTUGAL,PT,PT-PEGI,175.2.3,,,Drugs,Drugs
+PORTUGAL,PT,PT-PEGI,175.2.4,,,Fear,Fear
+PORTUGAL,PT,PT-PEGI,175.2.5,,,Gambling,Gambling
+PORTUGAL,PT,PT-PEGI,175.2.6,,,Sex,Sex
+PORTUGAL,PT,PT-PEGI,175.2.7,,,Violence,Violence
+PORTUGAL,PT,PT-PEGI,175.2.8,,,Online gameplay,Online gameplay
+PORTUGAL,PT,PT-PEGI,175.2.9,,,In-Game Purchases,In-Game Purchases
+PORTUGAL,PT,PT-RTP,43.1,T,,,For all audiences
+PORTUGAL,PT,PT-RTP,43.2,10,,,For persons of age 10 and above. Parental Guidance is suggested.
+PORTUGAL,PT,PT-RTP,43.3,12,,,For persons of age 12 and above. Parental Guidance is suggested.
+PORTUGAL,PT,PT-RTP,43.4,16,,,For persons of age 16 and above.
+ROMANIA,RO,RO-CNA,105.1.1,AP,,,Parental guidance.
+ROMANIA,RO,RO-CNA,105.1.2,12,,,prohibited to minors under 12
+ROMANIA,RO,RO-CNA,105.1.3,15,,,prohibited to minors under 15
+ROMANIA,RO,RO-CNA,105.1.4,18,,,Suitable for ages 18 and over
+ROMANIA,RO,RO-CNA,105.1.5,18+,,,Suitable for ages 18 and over
+ROMANIA,RO,RO-CNA,105.1.6,G,,,Programmes accessible to all audience categories (no warning symbol).
+ROMANIA,RO,RO-PEGI,176.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+ROMANIA,RO,RO-PEGI,176.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+ROMANIA,RO,RO-PEGI,176.1.3,PEGI-7,PEGI 7,,PEGI 7
+ROMANIA,RO,RO-PEGI,176.1.4,PEGI-12,PEGI 12,,PEGI 12
+ROMANIA,RO,RO-PEGI,176.1.5,PEGI-16,PEGI 16,,PEGI 16
+ROMANIA,RO,RO-PEGI,176.1.6,PEGI-18,PEGI 18,,PEGI 18
+ROMANIA,RO,RO-PEGI,176.2.1,,,Language,Language
+ROMANIA,RO,RO-PEGI,176.2.2,,,Discrimination,Discrimination
+ROMANIA,RO,RO-PEGI,176.2.3,,,Drugs,Drugs
+ROMANIA,RO,RO-PEGI,176.2.4,,,Fear,Fear
+ROMANIA,RO,RO-PEGI,176.2.5,,,Gambling,Gambling
+ROMANIA,RO,RO-PEGI,176.2.6,,,Sex,Sex
+ROMANIA,RO,RO-PEGI,176.2.7,,,Violence,Violence
+ROMANIA,RO,RO-PEGI,176.2.8,,,Online gameplay,Online gameplay
+ROMANIA,RO,RO-PEGI,176.2.9,,,In-Game Purchases,In-Game Purchases
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.1,0+,,,Suitable for all ages
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.2,6+,,,Media suitable for people aged 6 and older
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.3,12+,,,Media suitable for people aged 12 and older
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.4,16+,,,Media suitable for people aged 16 and older
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.5,18+,,,Media suitable only for people aged 18 and older
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.6,0,,,Suitable for ages 6 and over
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.7,6,,,Suitable for ages 6 and over
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.8,12,,,Suitable for ages 12 and over
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.9,14,,,For viewers aged 14 and over
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.10,16,,,Suitable for ages 16 and over
+RUSSIAN FEDERATION,RU,RU-MKRF,71.1.11,18,,,Suitable for ages 18 and over
+SAUDIARABIA,SA,SA-CIC-SA,177.1.1,G,,,Suitable for all ages
+SAUDIARABIA,SA,SA-CIC-SA,177.1.2,PG,,,Suitable for ages 12 and over
+SAUDIARABIA,SA,SA-CIC-SA,177.1.3,PG12,,,Suitable for ages 12 and over
+SAUDIARABIA,SA,SA-CIC-SA,177.1.4,R12,,,Suitable for ages 12 and over
+SAUDIARABIA,SA,SA-CIC-SA,177.1.5,R15,,,Suitable for ages 15 and over
+SAUDIARABIA,SA,SA-CIC-SA,177.1.6,R18,,,Suitable for ages 18 and over
+SAUDIARABIA,SA,SA-CIC-SA,177.1.7,PG15,,,Suitable for ages 15 and over
+SAUDIARABIA,SA,SA-GCAM,77.1.1,G,FAM,,Cinema: Suitable for all audiences.
+SAUDIARABIA,SA,SA-GCAM,77.1.2,PG,,,Cinema: General viewing; parental guidance is recommended for children under 12.
+SAUDIARABIA,SA,SA-GCAM,77.1.3,PG12,PG,,Cinema: May not be suitable for children under 12; mandatory adult supervision for minors under 12.
+SAUDIARABIA,SA,SA-GCAM,77.1.4,PG15,PG 15; PG 15-D; PG15-D; 15,,Suitable for ages 15 and over
+SAUDIARABIA,SA,SA-GCAM,77.1.5,R15,,,Cinema: Strictly restricted; no one under 15 admitted.
+SAUDIARABIA,SA,SA-GCAM,77.1.6,R18,18; R,,Cinema: Strictly restricted; no one under 18 admitted.
+SAUDIARABIA,SA,SA-GCAM,77.1.7,3,,,Video game: Suitable for ages 3 and older.
+SAUDIARABIA,SA,SA-GCAM,77.1.8,7,,,Video game: Suitable for ages 7 and older.
+SAUDIARABIA,SA,SA-GCAM,77.1.9,12,,,Video game: Suitable for ages 12 and older.
+SAUDIARABIA,SA,SA-GCAM,77.1.10,16,,,Video game: Suitable for ages 16 and older.
+SAUDIARABIA,SA,SA-GCAM,77.1.11,18,,,Video game: Suitable for ages 18 and older (restricted to adults).
+SAUDIARABIA,SA,SA-OSN,78.1.1,FAM,,,Suitable for all the family.
+SAUDIARABIA,SA,SA-OSN,78.1.2,PG,,,Parental guidance advised
+SAUDIARABIA,SA,SA-OSN,78.1.3,PG15,PG 15; PG 15-D; PG15-D; 15,,Suitable for ages 15 and older.
+SAUDIARABIA,SA,SA-OSN,78.1.4,18,,,Unsuitable for ages under 18.
+SAUDIARABIA,SA,SA-OSN,78.1.5,R,,,Adults only.
+SWEDEN,SE,SE-PEGI,178.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+SWEDEN,SE,SE-PEGI,178.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+SWEDEN,SE,SE-PEGI,178.1.3,PEGI-7,PEGI 7,,PEGI 7
+SWEDEN,SE,SE-PEGI,178.1.4,PEGI-12,PEGI 12,,PEGI 12
+SWEDEN,SE,SE-PEGI,178.1.5,PEGI-16,PEGI 16,,PEGI 16
+SWEDEN,SE,SE-PEGI,178.1.6,PEGI-18,PEGI 18,,PEGI 18
+SWEDEN,SE,SE-PEGI,178.2.1,,,Language,Language
+SWEDEN,SE,SE-PEGI,178.2.2,,,Discrimination,Discrimination
+SWEDEN,SE,SE-PEGI,178.2.3,,,Drugs,Drugs
+SWEDEN,SE,SE-PEGI,178.2.4,,,Fear,Fear
+SWEDEN,SE,SE-PEGI,178.2.5,,,Gambling,Gambling
+SWEDEN,SE,SE-PEGI,178.2.6,,,Sex,Sex
+SWEDEN,SE,SE-PEGI,178.2.7,,,Violence,Violence
+SWEDEN,SE,SE-PEGI,178.2.8,,,Online gameplay,Online gameplay
+SWEDEN,SE,SE-PEGI,178.2.9,,,In-Game Purchases,In-Game Purchases
+SWEDEN,SE,SE-SB,44.1,Btl,,,Suitable for all ages
+SWEDEN,SE,SE-SB,44.2,7,,,Suitable for children of at least 7 years of age
+SWEDEN,SE,SE-SB,44.3,11,,,Suitable for children of at least 11 years of age
+SWEDEN,SE,SE-SB,44.4,15,,,No one under 15 years of age admitted
+SWEDEN,SE,SE-SB,44.5,18,,,No one under 18 years of age admitted
+SWEDEN,SE,SE-SM-SA,179.1.1,All ages,Barntillåten,,An all-ages film should be viewable in a cinema by a child under 7 without an adult.
+SWEDEN,SE,SE-SM-SA,179.1.2,7,7-årsgränsen,,A film with an age-7 limit should be viewable in a cinema by an unaccompanied 7-year-old.
+SWEDEN,SE,SE-SM-SA,179.1.3,11,11-årsgränsen,,A film with an age-11 limit should be viewable in a cinema by an unaccompanied 11-year-old.
+SWEDEN,SE,SE-SM-SA,179.1.4,15,15-årsgränsen,,Suitable for ages 15 and over
+SINGAPORE,SG,SG-MDA,45.1,G,General,,Suitable for all ages and audiences
+SINGAPORE,SG,SG-MDA,45.2,PG,Parental Guidance,,Parental supervision is advised
+SINGAPORE,SG,SG-MDA,45.3,NC16,,,No children below 16 years old
+SINGAPORE,SG,SG-MDA,45.4,M18,,,Mature 18 for persons 18 years and above
+SINGAPORE,SG,SG-MDA,45.5,R21,,,Restricted to persons 21 years and above
+SINGAPORE,SG,SG-MDA,45.6,PG13,Parental Guidance 13,,Suitable for persons 13 and above but parental guidance is advised for children below 13
+SINGAPORE,SG,SG-MDA-VG,106.1.1,Adv16,Advisory 16,,Suitable for individuals who are at least 16 years old
+SINGAPORE,SG,SG-MDA-VG,106.1.2,M18,Mature 18,,Restricted to individuals who are at least 18 years old
+SINGAPORE,SG,SG-MDA-VG,106.2.1,,,T,T
+SINGAPORE,SG,SG-MDA-VG,106.2.2,,,V,V
+SINGAPORE,SG,SG-MDA-VG,106.2.3,,,N,N
+SINGAPORE,SG,SG-MDA-VG,106.2.4,,,S,S
+SINGAPORE,SG,SG-MDA-VG,106.2.5,,,L,L
+SINGAPORE,SG,SG-MDA-VG,106.2.6,,,D,D
+SINGAPORE,SG,SG-MDA-VG,106.2.7,,,H,H
+SLOVENIA,SI,SI-PEGI,180.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+SLOVENIA,SI,SI-PEGI,180.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+SLOVENIA,SI,SI-PEGI,180.1.3,PEGI-7,PEGI 7,,PEGI 7
+SLOVENIA,SI,SI-PEGI,180.1.4,PEGI-12,PEGI 12,,PEGI 12
+SLOVENIA,SI,SI-PEGI,180.1.5,PEGI-16,PEGI 16,,PEGI 16
+SLOVENIA,SI,SI-PEGI,180.1.6,PEGI-18,PEGI 18,,PEGI 18
+SLOVENIA,SI,SI-PEGI,180.2.1,,,Language,Language
+SLOVENIA,SI,SI-PEGI,180.2.2,,,Discrimination,Discrimination
+SLOVENIA,SI,SI-PEGI,180.2.3,,,Drugs,Drugs
+SLOVENIA,SI,SI-PEGI,180.2.4,,,Fear,Fear
+SLOVENIA,SI,SI-PEGI,180.2.5,,,Gambling,Gambling
+SLOVENIA,SI,SI-PEGI,180.2.6,,,Sex,Sex
+SLOVENIA,SI,SI-PEGI,180.2.7,,,Violence,Violence
+SLOVENIA,SI,SI-PEGI,180.2.8,,,Online gameplay,Online gameplay
+SLOVENIA,SI,SI-PEGI,180.2.9,,,In-Game Purchases,In-Game Purchases
+SLOVAKIA,SK,SK-Film,107.1.1,G,,,Suitable for all age groups
+SLOVAKIA,SK,SK-Film,107.1.2,7,,,Unsuitable for minors under 7
+SLOVAKIA,SK,SK-Film,107.1.3,P2,PG-12,,Not suitable for minors under 12
+SLOVAKIA,SK,SK-Film,107.1.4,P5,PG-15,,Not suitable for minors under 15
+SLOVAKIA,SK,SK-Film,107.1.5,P8,PG-18,,Not suitable for minors under 18
+SLOVAKIA,SK,SK-Film,107.1.6,U,,,Suitable for all ages (JSO / common catalog form).
+SLOVAKIA,SK,SK-Film,107.1.7,12,,,Not suitable under 12 (JSO 2024).
+SLOVAKIA,SK,SK-Film,107.1.8,15,,,Not suitable under 15 (JSO 2024).
+SLOVAKIA,SK,SK-Film,107.1.9,18,,,Not suitable under 18 (JSO 2024).
+SLOVAKIA,SK,SK-PEGI,181.1.1,PEGI-3,PEGI 3,,suitable for all age groups
+SLOVAKIA,SK,SK-PEGI,181.1.2,PEGI-OK,PEGI OK,,there is nothing in the game that would lead to a higher rating than the standard 3+ category
+SLOVAKIA,SK,SK-PEGI,181.1.3,PEGI-7,PEGI 7,,PEGI 7
+SLOVAKIA,SK,SK-PEGI,181.1.4,PEGI-12,PEGI 12,,PEGI 12
+SLOVAKIA,SK,SK-PEGI,181.1.5,PEGI-16,PEGI 16,,PEGI 16
+SLOVAKIA,SK,SK-PEGI,181.1.6,PEGI-18,PEGI 18,,PEGI 18
+SLOVAKIA,SK,SK-PEGI,181.2.1,,,Language,Language
+SLOVAKIA,SK,SK-PEGI,181.2.2,,,Discrimination,Discrimination
+SLOVAKIA,SK,SK-PEGI,181.2.3,,,Drugs,Drugs
+SLOVAKIA,SK,SK-PEGI,181.2.4,,,Fear,Fear
+SLOVAKIA,SK,SK-PEGI,181.2.5,,,Gambling,Gambling
+SLOVAKIA,SK,SK-PEGI,181.2.6,,,Sex,Sex
+SLOVAKIA,SK,SK-PEGI,181.2.7,,,Violence,Violence
+SLOVAKIA,SK,SK-PEGI,181.2.8,,,Online gameplay,Online gameplay
+SLOVAKIA,SK,SK-PEGI,181.2.9,,,In-Game Purchases,In-Game Purchases
+SLOVAKIA,SK,SK-TV,108.1.1,G,,,Appropriate for minors under the age of 12
+SLOVAKIA,SK,SK-TV,108.1.2,U,,,Appropriate for all age groups of minors
+SLOVAKIA,SK,SK-TV,108.1.3,E7-,,,Educational program appropriate for minors under the age of 7
+SLOVAKIA,SK,SK-TV,108.1.4,E7+,,,Educational program appropriate for minors over the age of 7
+SLOVAKIA,SK,SK-TV,108.1.5,E12,,,Educational program appropriate for minors over the age of 12
+SLOVAKIA,SK,SK-TV,108.1.6,E15,,,Educational program appropriate for minors over the age of 15
+SLOVAKIA,SK,SK-TV,108.1.7,7,,,Inappropriate for minors under the age of 7
+SLOVAKIA,SK,SK-TV,108.1.8,12,,,Inappropriate for minors under the age of 12
+SLOVAKIA,SK,SK-TV,108.1.9,15,,,Inappropriate for minors under the age of 15
+SLOVAKIA,SK,SK-TV,108.1.10,18,,,Inappropriate for minors under the age of 18
+SLOVAKIA,SK,SK-TV,108.2.1,,Violence,N,Violence content descriptor (JSO / vyhlaska 328/2023).
+SLOVAKIA,SK,SK-TV,108.2.2,,Discrimination,D,Discrimination content descriptor (JSO).
+SLOVAKIA,SK,SK-TV,108.2.3,,Fear,S,Fear content descriptor (JSO).
+SLOVAKIA,SK,SK-TV,108.2.4,,Addiction,Z,Addiction content descriptor (JSO).
+SLOVAKIA,SK,SK-TV,108.2.5,,Sex,X,Sex content descriptor (JSO).
+SLOVAKIA,SK,SK-TV,108.2.6,,Vulgar language,V,Vulgar language content descriptor (JSO).
+SLOVAKIA,SK,SK-TV,108.2.7,,Nudity,H,Nudity content descriptor (JSO).
+EL SALVADOR,SV,SV-Film,109.1.1,AA,,,Suitable for all audiences.
+EL SALVADOR,SV,SV-Film,109.1.2,A,,,Viewers under 12 must be accompanied by an adult.
+EL SALVADOR,SV,SV-Film,109.1.3,B,,,Suitable for ages 13 and over.
+EL SALVADOR,SV,SV-Film,109.1.4,C,,,Suitable for ages 15 and over.
+EL SALVADOR,SV,SV-Film,109.1.5,D,,,Suitable for ages 18 and over.
+EL SALVADOR,SV,SV-Film,109.1.6,E,,,Suitable for ages 21 and over.
+THAILAND,TH,TH-BFVC,65.1.1,P,,,"Promotional, film is educational and viewing is encouraged for all Thai people.."
+THAILAND,TH,TH-BFVC,65.1.2,G,,,Suitable for general audiences
+THAILAND,TH,TH-BFVC,65.1.3,13+,,,No one under the age of 13 admitted
+THAILAND,TH,TH-BFVC,65.1.4,15+,,,No one under the age of 15 admitted
+THAILAND,TH,TH-BFVC,65.1.5,18+,,,No one under the age of 18 admitted
+THAILAND,TH,TH-BFVC,65.1.6,20+,,,For views over 20 years old only
+THAILAND,TH,TH-BFVC,65.1.7,E,,,"promoting arts, national culture and traditions"
+THAILAND,TH,TH-BFVC,65.1.8,13,,,no one under 13 admitted
+THAILAND,TH,TH-BFVC,65.1.9,15,,,no one under 15 admitted
+THAILAND,TH,TH-BFVC,65.1.10,18,,,no one under 18 admitted
+THAILAND,TH,TH-BFVC,65.1.11,20,,,no one under 20 admitted
+THAILAND,TH,TH-BFVC,65.1.12,B,,,"offensive to moral decency, national security or the monarchy"
+THAILAND,TH,TH-BFVC,65.1.13,20-,,,Restricted; under 20 not admitted (ID checks).
+THAILAND,TH,TH-BFVC,65.1.14,Banned,,,Not permitted for public exhibition in Thailand.
+TURKEY,TR,TR-AI,110.1.1,GA,General Audience,,Parental guidance rating: GA
+TURKEY,TR,TR-AI,110.1.2,7+,For Ages 7 and Up,,Parental guidance rating: 7+
+TURKEY,TR,TR-AI,110.1.3,13+,For Ages 13 and Up,,Parental guidance rating: 13+
+TURKEY,TR,TR-AI,110.1.4,18+,For Ages 18 and Up,,Parental guidance rating: 18+
+TURKEY,TR,TR-AI,110.2.1,,,V,Violence
+TURKEY,TR,TR-AI,110.2.2,,,S,Sexuality
+TURKEY,TR,TR-AI,110.2.3,,,N,Negative Examples
+TURKEY,TR,TR-AISS,46.1.1,All,,,Suitable for all ages
+TURKEY,TR,TR-AISS,46.1.2,7+,,,Suitable for children of at least 7 years of age
+TURKEY,TR,TR-AISS,46.1.3,13+,,,Suitable for children of at least 11 years of age
+TURKEY,TR,TR-AISS,46.1.4,18+,,,No one under 15 years of age admitted
+TURKEY,TR,TR-AISS,46.1.5,6+,,,Suitable for children of at least 6 years of age
+TURKEY,TR,TR-AISS,46.1.6,10+,,,Suitable for children of at least 10 years of age
+TURKEY,TR,TR-AISS,46.1.7,16+,,,Suitable for persons of at least 16 years of age
+TURKEY,TR,TR-AISS,46.1.8,6A,,,Viewers under 6 may watch with accompanying family members
+TURKEY,TR,TR-AISS,46.1.9,10A,,,Viewers under 10 may watch with accompanying family members
+TURKEY,TR,TR-AISS,46.1.10,13A,,,Viewers under 13 may watch with accompanying family members
+TURKEY,TR,TR-AISS,46.2.1,,,Sexual content,Content advisory: Cinsellik içerir
+TURKEY,TR,TR-AISS,46.2.2,,,Violence,Content advisory: Şiddet ya da korku içerir
+TURKEY,TR,TR-AISS,46.2.3,,,Negative behaviour,Content advisory: Olumsuz örnek oluşturabilecek davranışlar içerir
+TURKEY,TR,TR-IBMCT,182.1.1,GA,,,General audience
+TURKEY,TR,TR-IBMCT,182.1.2,6A,,,Viewers under 6 may watch with family accompaniment
+TURKEY,TR,TR-IBMCT,182.1.3,6,6+,,For audiences aged 6 and over.
+TURKEY,TR,TR-IBMCT,182.1.4,7A,,,Viewers under 7 may watch with family accompaniment
+TURKEY,TR,TR-IBMCT,182.1.5,7,7+,,For audiences aged 7 and over.
+TURKEY,TR,TR-IBMCT,182.1.6,10A,,,Viewers under 10 may watch with family accompaniment
+TURKEY,TR,TR-IBMCT,182.1.7,10,10+,,For audiences aged 10 and over.
+TURKEY,TR,TR-IBMCT,182.1.8,13A,,,Viewers under 13 may watch with family accompaniment.
+TURKEY,TR,TR-IBMCT,182.1.9,13,13+,,For audiences aged 13 and over.
+TURKEY,TR,TR-IBMCT,182.1.10,15A,,,Viewers under 15 may watch with family accompaniment.
+TURKEY,TR,TR-IBMCT,182.1.11,15,15+,,For audiences aged 15 and over.
+TURKEY,TR,TR-IBMCT,182.1.12,16,16+,,For audiences aged 16 and over.
+TURKEY,TR,TR-IBMCT,182.1.13,18,18+,,For audiences aged 18 and over.
+TURKEY,TR,TR-IBMCT,182.2.1,,,V,V
+TURKEY,TR,TR-IBMCT,182.2.2,,,B,B
+TURKEY,TR,TR-IBMCT,182.2.3,,,S,S
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW,111.1.1,G,General audiences,,Viewing is permitted for audiences of all ages.
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW,111.1.2,P,Protected,,Suitable for ages 11 and over
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW,111.1.3,PG,Parental guidance,,Viewing is not permitted for children under 12.
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW,111.1.4,R-12,Restricted-12,,Viewing not permitted for children under age 12
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW,111.1.5,R-15,Restricted-15,,Viewing not permitted for those under age 15
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW,111.1.6,R,Restricted,,Viewing is not permitted for those under 18.
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW-TV,112.1.1,G,,,suitable for watching by general audiences
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW-TV,112.1.2,P,,,not suitable for viewing by children under the age of six; children over six and under the age of twelve
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW-TV,112.1.3,PG-12,,,not suitable for viewing by children under the age of twelve.
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW-TV,112.1.4,PG-15,,,not suitable for viewing by children under the age of fifteen.
+"TAIWAN, PROVINCE OF CHINA",TW,TW-MOC-TW-TV,112.1.5,R,,,not suitable for viewing by people under the age of eighteen.
+UKRAINE,UA,UA-Ukraine,113.1.1,Yes,,,Children's audience (DA) - films made for children; no coarseness/violence/obscenity.
+UKRAINE,UA,UA-Ukraine,113.1.2,12,,,Film that children under 12 may view only with parents. Unaccompanied viewing by under-12s is prohibited.
+UKRAINE,UA,UA-Ukraine,113.1.3,For,,,General audience (ZA) - suitable for all ages / family viewing.
+UKRAINE,UA,UA-Ukraine,113.1.4,14,,,Film that children under 14 may view only with parents. Unaccompanied viewing by under-14s is prohibited.
+UKRAINE,UA,UA-Ukraine,113.1.5,16,,,Film prohibited for persons under 16.
+UKRAINE,UA,UA-Ukraine,113.1.6,18,,,Film prohibited for persons under 18.
+UKRAINE,UA,UA-Ukraine,113.1.7,X21,,,Film prohibited for persons under 21.
+UKRAINE,UA,UA-Ukraine,113.1.8,Denied,,,Films for which the Ukrainian State Film Agency refuses state registration and a distribution certificate.
+UNITED STATES,US,US-ESRB,47.1.1,EC,,,Suitable for ages 3 and over
+UNITED STATES,US,US-ESRB,47.1.2,E,,,Content generally suitable for all ages.
+UNITED STATES,US,US-ESRB,47.1.3,E10+,,,Suitable for ages 10 and over
+UNITED STATES,US,US-ESRB,47.1.4,T,,,Content generally suitable for ages 13 and up.
+UNITED STATES,US,US-ESRB,47.1.5,M,,,Content generally suitable for ages 17 and up.
+UNITED STATES,US,US-ESRB,47.1.6,AO,,,Suitable for ages 18 and over
+UNITED STATES,US,US-ESRB,47.1.7,RP,,,Not yet assigned a final ESRB rating.
+UNITED STATES,US,US-ESRB,47.1.8,RP17,,,Suitable for ages 17 and over
+UNITED STATES,US,US-ESRB,47.1.9,C,,,Content is intended for young children.
+UNITED STATES,US,US-ESRB,47.1.10,10-plus,,,Suitable for ages 10 and over
+UNITED STATES,US,US-ESRB,47.1.11,A,,,Suitable for ages 18 and over
+UNITED STATES,US,US-ESRB,47.2.1,,,Alcohol Reference,Reference to and/or images of alcoholic beverages
+UNITED STATES,US,US-ESRB,47.2.2,,,Animated Blood,Discoloured and/or unrealistic depictions of blood
+UNITED STATES,US,US-ESRB,47.2.3,,,Blood,Depictions of blood
+UNITED STATES,US,US-ESRB,47.2.4,,,Blood and Gore,Depictions of blood or the mutilation of body parts
+UNITED STATES,US,US-ESRB,47.2.5,,,Cartoon Violence,Violent actions involving cartoon-like situations and characters.
+UNITED STATES,US,US-ESRB,47.2.6,,,Comic Mischief,Depictions or dialogue involving slapstick or suggestive humour
+UNITED STATES,US,US-ESRB,47.2.7,,,Crude Humour,"Depictions or dialogue involving vulgar antics, including 'bathroom"" humour"
+UNITED STATES,US,US-ESRB,47.2.8,,,Drug Reference,Reference to and/or images of illegal drugs
+UNITED STATES,US,US-ESRB,47.2.9,,,Edutainment,Content of product provides user with specific skills development or reinforcement learning within an entertainment setting.
+UNITED STATES,US,US-ESRB,47.2.10,,,Fantasy Violence,"Violent actions of a fantasy nature, involving human or non-human characters in situations easily distinguishable from real life"
+UNITED STATES,US,US-ESRB,47.2.11,,,Informational,"Overall content of product contains data, facts, resource information, reference materials or instructional text"
+UNITED STATES,US,US-ESRB,47.2.12,,,Intense Violence,Graphic and realistic-looking depictions of physical conflict.
+UNITED STATES,US,US-ESRB,47.2.13,,,Language,Mild to moderate use of profanity
+UNITED STATES,US,US-ESRB,47.2.14,,,Lyrics,"Mild references to profanity, sexuality, violence, alcohol or drug use in music"
+UNITED STATES,US,US-ESRB,47.2.15,,,Mature Humour,"Depictions or dialogue involving ""adult"" humour, including sexual references"
+UNITED STATES,US,US-ESRB,47.2.16,,,Mild Violence,Mild scenes depicting characters in unsafe and/or violent situations
+UNITED STATES,US,US-ESRB,47.2.17,,,Nudity,Graphic or prolonged depictions of nudity
+UNITED STATES,US,US-ESRB,47.2.18,,,Partial Nudity,Brief and/or mild depictions of nudity
+UNITED STATES,US,US-ESRB,47.2.19,,,Real Gambling,"Player can gamble, including betting or wagering real cash or currency"
+UNITED STATES,US,US-ESRB,47.2.20,,,Sexual Themes,Mild to moderate sexual references and/or depictions. May include partial nudity
+UNITED STATES,US,US-ESRB,47.2.21,,,Sexual Violence,Depictions of rape or other violent sexual acts
+UNITED STATES,US,US-ESRB,47.2.22,,,Simulated Gambling,Player can gamble without betting or wagering real cash or currency
+UNITED STATES,US,US-ESRB,47.2.23,,,Some Adult Assistance May Be Needed,Intended for very young ages
+UNITED STATES,US,US-ESRB,47.2.24,,,Strong Language,Explicit and/or frequent use of profanity
+UNITED STATES,US,US-ESRB,47.2.25,,,Strong Lyrics,"Explicit and/or frequent references to profanity, sex, violence, alcohol or drug use in music"
+UNITED STATES,US,US-ESRB,47.2.26,,,Strong Sexual Content,"Graphic references to and/or depictions of sexual behaviour, possibly including nudity"
+UNITED STATES,US,US-ESRB,47.2.27,,,Suggestive Themes,Mild provocative references or materials
+UNITED STATES,US,US-ESRB,47.2.28,,,Tobacco Reference,Reference to and/or images of tobacco products
+UNITED STATES,US,US-ESRB,47.2.29,,,Use of Drugs,The consumption or use of illegal drugs
+UNITED STATES,US,US-ESRB,47.2.30,,,Use of Alcohol,The consumption of alcoholic beverages
+UNITED STATES,US,US-ESRB,47.2.31,,,Use of Tobacco,The consumption of tobacco products
+UNITED STATES,US,US-ESRB,47.2.32,,,Violence,Contains violence
+UNITED STATES,US,US-FAB,114.1.1,F,FAMILY,,All Ages
+UNITED STATES,US,US-FAB,114.1.2,C,CHILDREN,,Ages 10 and Under
+UNITED STATES,US,US-FAB,114.1.3,PD,PARENTAL DESCRETION,,Content Description Implies Age Suitablility
+UNITED STATES,US,US-FAB,114.1.4,PD-M,PARENTAL DESCRETION MATURE,,Ages 13 and Over
+UNITED STATES,US,US-FAB,114.1.5,M,MATURE,,Replaced by 'PD'
+UNITED STATES,US,US-FAB,114.1.6,VM,VERY MATURE,,Replaced by PD-M
+UNITED STATES,US,US-FAB,114.1.7,EM,EXTREMELY MATURE,,Ages 17 and Over
+UNITED STATES,US,US-FAB,114.1.8,AO,ADULTS ONLY,,Ages 18 and Over
+UNITED STATES,US,US-FAB,114.2.1,,,L-M,L-M
+UNITED STATES,US,US-FAB,114.2.2,,,L-S,L-S
+UNITED STATES,US,US-FAB,114.2.3,,,N,N
+UNITED STATES,US,US-FAB,114.2.4,,,N-B,N-B
+UNITED STATES,US,US-FAB,114.2.5,,,V,V
+UNITED STATES,US,US-FAB,114.2.6,,,V-G,V-G
+UNITED STATES,US,US-FAB,114.2.7,,,V-FW,V-FW
+UNITED STATES,US,US-FAB,114.2.8,,,FY,FY
+UNITED STATES,US,US-FAB,114.2.9,,,S,S
+UNITED STATES,US,US-FAB,114.2.10,,,S-E,S-E
+UNITED STATES,US,US-FAB,114.2.11,,,S-T,S-T
+UNITED STATES,US,US-FAB,114.2.12,,,S-I,S-I
+UNITED STATES,US,US-FAB,114.2.13,,,S-Ex,S-Ex
+UNITED STATES,US,US-FAB,114.2.14,,,S-Sc,S-Sc
+UNITED STATES,US,US-FAB,114.2.15,,,S-In,S-In
+UNITED STATES,US,US-FAB,114.2.16,,,D,D
+UNITED STATES,US,US-MPAA,48.1,G,General,,General audiences. All ages admitted.
+UNITED STATES,US,US-MPAA,48.2,PG,Parental Guidance,,Parental guidance suggested. Theme or content may not be suitable for children.
+UNITED STATES,US,US-MPAA,48.3,PG-13,,,Parents strongly cautioned
+UNITED STATES,US,US-MPAA,48.4,R,Restricted,,Under 17 requires accompyning parent or adult guardian.
+UNITED STATES,US,US-MPAA,48.5,NC-17,,,Not one 17 and under admitted.
+UNITED STATES,US,US-MPAA,48.6,NR,UR,,Not rated or Unrated
+UNITED STATES,US,US-MPAA,48.7,TV-14,,,Parents strongly cautioned
+UNITED STATES,US,US-MPAA,48.8,M,,,Suggested for Mature Audiences (Parental Discretion Advised)
+UNITED STATES,US,US-MPAA,48.9,GP,,,All Ages Admitted - Parental Guidance Suggested.
+UNITED STATES,US,US-MPAA,48.10,X,,,No One 17 and Under Admitted
+UNITED STATES,US,US-MPAAT,115.1.1,GB,Green Band,,approved for all or appropriate audiences
+UNITED STATES,US,US-MPAAT,115.1.2,RB,Red Band,,approved for restricted audiences only
+UNITED STATES,US,US-RIAA,49.1,Parental Advisory,,,The Parental Advisory is a notice to consumers that recordings identified by this value may contain strong language or depiction
+UNITED STATES,US,US-RIAA,49.2,PAL,,,"Recordings identified by this logo may contain strong language or depictions of violence, sex or substance abuse."
+UNITED STATES,US,US-TVPG,50.1,TV-Y,,,All children
+UNITED STATES,US,US-TVPG,50.2,TV-Y7,,,Directed to other children above 7
+UNITED STATES,US,US-TVPG,50.3,TV-Y7-FV,,,Directed to other children above 7 due to fantasy and violent content
+UNITED STATES,US,US-TVPG,50.4,TV-G,,,General Audience - All ages admitted
+UNITED STATES,US,US-TVPG,50.5,TV-PG,,,Parental guidance suggested
+UNITED STATES,US,US-TVPG,50.6,TV-14,,,Parents strongly cautioned
+UNITED STATES,US,US-TVPG,50.7,TV-MA,,,Mature audience only
+UNITED STATES,US,US-V-Chip,73.1,Ratings,,,Rating values for this system
+UNITED STATES,US,US-V-Chip,73.2.1,,,V,Violence
+UNITED STATES,US,US-V-Chip,73.2.2,,,L,Coarse Language
+UNITED STATES,US,US-V-Chip,73.2.3,,,S,Sexual Content
+UNITED STATES,US,US-V-Chip,73.2.4,,,D,Suggestive Dialogue
+URUGUAY,UY,UY-INAU,116.1.1,TP,,,Suitable for all audiences
+URUGUAY,UY,UY-INAU,116.1.2,6,,,AM 6 years
+URUGUAY,UY,UY-INAU,116.1.3,9,,,AM 9 years
+URUGUAY,UY,UY-INAU,116.1.4,12,,,AM 12 years
+URUGUAY,UY,UY-INAU,116.1.5,15,,,AM 15 years
+URUGUAY,UY,UY-INAU,116.1.6,18,,,AM 18 years
+URUGUAY,UY,UY-INAU,116.1.7,ATP,,,Suitable for all audiences (INAU public form).
+URUGUAY,UY,UY-INAU,116.1.8,AM12,,,Suitable for ages 12 and over.
+URUGUAY,UY,UY-INAU,116.1.9,AM15,,,Suitable for ages 15 and over.
+URUGUAY,UY,UY-INAU,116.1.10,AM18,,,Suitable for ages 18 and over.
+URUGUAY,UY,UY-INAU,116.1.11,R18,,,Restricted 18 — under 18 not admitted (where used).
+VENEZUELA,VE,VE-RESORTE-Health,117.1.1,A,Health Type-A,,"texts, images or sounds used for the dissemination of information, opinion or knowledge about prevention, treatment and elimination of alcohol"
+VENEZUELA,VE,VE-RESORTE-Health,117.1.2,B,Health Type-B,,"texts, images or sounds used for the dissemination of information, opinion or knowledge about prevention, treatment and elimination of alcohol"
+VENEZUELA,VE,VE-RESORTE-Health,117.1.3,C,Health Type-C,,"texts, images or sounds in programs and promotions that refers directly or indirectly: Moderate alcohol consumption or snuff, without explicitly"
+VENEZUELA,VE,VE-RESORTE-Health,117.1.4,D,Health Type-D,,"texts, images or sounds in programs and promotions that directly or indirectly relate to excessive consumption of alcohol or snuff"
+VENEZUELA,VE,VE-RESORTE-Language,118.1.1,A,Language Type-A,,"texts, images or sounds commonly used, which can be seen by children and adolescents without requiring guidance from mothers, fathers"
+VENEZUELA,VE,VE-RESORTE-Language,118.1.2,B,Language Type-B,,"texts, images or sounds, in common usage, have a vile character."
+VENEZUELA,VE,VE-RESORTE-Language,118.1.3,C,Language Type-C,,"texts, images or sounds, in common usage, is obscene, constituting imprecations, to describe, depict or allude without explicit educational purpose"
+VENEZUELA,VE,VE-RESORTE-Sexo,119.1.1,A,Sex Type-A,,"texts, images or sounds used for the dissemination of information, opinion and knowledge about sexual and reproductive health, motherhood, parenting"
+VENEZUELA,VE,VE-RESORTE-Sexo,119.1.2,B,Sex Type-B,,"texts, images or sounds used for the dissemination of information, opinion and knowledge on human sexuality and reproduction and artistic"
+VENEZUELA,VE,VE-RESORTE-Sexo,119.1.3,C,Sex Type-C,,"Texts, implied sexual images or sounds without educational purpose, or manifestations of an erotic or approaches that do not include"
+VENEZUELA,VE,VE-RESORTE-Sexo,119.1.4,D,Sex Type-D,,"texts, images or sounds on nudity without educational purpose, in which not allude or genitals showing; dramatized sex acts or"
+VENEZUELA,VE,VE-RESORTE-Sexo,119.1.5,E,Sex Type-E,,"texts, images or sounds on actual sexual acts or practices; nudity without educational purpose which show the genitals, sexual acts"
+VENEZUELA,VE,VE-RESORTE-Violencia,120.1.1,A,Violence Type-A,,"texts, images or sounds used for the prevention or eradication of violence, which can be seen by children and adolescents"
+VENEZUELA,VE,VE-RESORTE-Violencia,120.1.2,B,Violence Type-B,,"texts, images or sounds that present dramatized violence or its consequences not explicitly."
+VENEZUELA,VE,VE-RESORTE-Violencia,120.1.3,C,Violence Type-C,,"Texts, graphic images or descriptions used for the prevention or eradication of violence, which if received by children or teenagers"
+VENEZUELA,VE,VE-RESORTE-Violencia,120.1.4,D,Violence Type-D,,"texts, images or graphic descriptions or actual violence presenting their consequences, not explicitly, or dramatized violence or its consequences and"
+VENEZUELA,VE,VE-RESORTE-Violencia,120.1.5,E,Violence Type-E,,"texts, images or graphic descriptions that present real or dramatized violence or its consequences in an explicit and detailed, physical"
+VIETNAM,VN,VN-MCST,121.1.1,P,,,Film is suitable for general viewing
+VIETNAM,VN,VN-MCST,121.1.2,0,,,Film is suitable for general viewing
+VIETNAM,VN,VN-MCST,121.1.3,C13,,,Restricted from audiences under 13
+VIETNAM,VN,VN-MCST,121.1.4,C16,,,Restricted from audiences under 16
+VIETNAM,VN,VN-MCST,121.1.5,16+,,,Restricted from audiences under 16
+VIETNAM,VN,VN-MCST,121.1.6,C18,,,Restricted from audiences under 18
+VIETNAM,VN,VN-MCST,121.1.7,NYR,,,Not Yet Rated
+VIETNAM,VN,VN-MCST,121.1.8,C,,,Film not permitted for distribution
+VIETNAM,VN,VN-MCST,121.1.9,T18,,,Film permitted for viewers aged 18 and over (18+)
+VIETNAM,VN,VN-MCST,121.1.10,T16,,,Film permitted for viewers aged 16 and over (16+)
+VIETNAM,VN,VN-MCST,121.1.11,T13,,,Film permitted for viewers aged 13 and over (13+)
+VIETNAM,VN,VN-MCST,121.1.12,K,,,Film may be shown to viewers under 13 only when accompanied by a parent or guardian
+SOUTH AFRICA,ZA,ZA-FPB,51.1.1,A,,,All ages
+SOUTH AFRICA,ZA,ZA-FPB,51.1.2,PG,,,A category with content that may be disturbing to or inappropriate for children
+SOUTH AFRICA,ZA,ZA-FPB,51.1.3,10M,,,Children under the age of 10 years must be accompanied by an adult
+SOUTH AFRICA,ZA,ZA-FPB,51.1.4,10M-13PG,,,Suitable for ages 13 and over
+SOUTH AFRICA,ZA,ZA-FPB,51.1.5,10,,,10 years and older only
+SOUTH AFRICA,ZA,ZA-FPB,51.1.6,16,,,16 years and older only
+SOUTH AFRICA,ZA,ZA-FPB,51.1.7,18,,,Adults only
+SOUTH AFRICA,ZA,ZA-FPB,51.1.8,7-9PG,,,Children aged 7–9 may view only when accompanied by an adult. Not suitable under 7.
+SOUTH AFRICA,ZA,ZA-FPB,51.1.9,10-12PG,,,Children aged 10–12 may view only when accompanied by an adult. Not suitable under 10.
+SOUTH AFRICA,ZA,ZA-FPB,51.1.10,13,,,13 years and older only
+SOUTH AFRICA,ZA,ZA-FPB,51.1.11,X18,,,Adults only; restricted distribution
+SOUTH AFRICA,ZA,ZA-FPB,51.1.12,XX,,,Refused classification
+SOUTH AFRICA,ZA,ZA-FPB,51.1.13,7-9-PG,,,material in not suitable for children under the age of 7.
+SOUTH AFRICA,ZA,ZA-FPB,51.1.14,10-12-PG,,,material in not suitable for children under the age of 10.
+SOUTH AFRICA,ZA,ZA-FPB,51.2.1,,,D,Drug and alocohol abuse
+SOUTH AFRICA,ZA,ZA-FPB,51.2.2,,,L,Strong language
+SOUTH AFRICA,ZA,ZA-FPB,51.2.3,,,N,Nudity
+SOUTH AFRICA,ZA,ZA-FPB,51.2.4,,,P,"Biased or prejudiced with regard to race, ethnicity, gender, religion, or other group identifiable characteristics"
+SOUTH AFRICA,ZA,ZA-FPB,51.2.5,,,S,Sex
+SOUTH AFRICA,ZA,ZA-FPB,51.2.6,,,V,Violence
+SOUTH AFRICA,ZA,ZA-FPB,51.2.7,,,H,H
+SOUTH AFRICA,ZA,ZA-FPB,51.2.8,,,CT,CT
+SOUTH AFRICA,ZA,ZA-FPB,51.2.9,,,IAT,IAT
+SOUTH AFRICA,ZA,ZA-FPB,51.2.10,,,SV,SV
+SOUTH AFRICA,ZA,ZA-FPB,51.2.11,,,B,B
+SOUTH AFRICA,ZA,ZA-FPB,51.2.12,,,Photo,Photo
+SOUTH AFRICA,ZA,ZA-FPB,51.2.13,,,CI,CI
