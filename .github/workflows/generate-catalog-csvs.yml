@@ -1,0 +1,65 @@
+name: Generate catalog CSVs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "skos/amagi_ebu_AssetTypeCS.ttl"
+      - "skos/amagi_ebu_IdentifierTypeCS_amgext.rdf"
+      - "skos/amagi_ebu_PartTypeCS.ttl"
+      - "skos/ebu_ContentGenreCS_amgext.ttl"
+      - "skos/ebu_ISO639_1LanguageCodeCS_resources_amgext.rdf"
+      - "skos/ebu_Iso3166_CountryCodeCS_amgext.rdf"
+      - "skos/ebu_RoleCodeCS_amgext.rdf"
+      - "skos/ebu_ParentalGuidanceCodeCS_amgext.ttl"
+      - "tools/rdf_to_csv/**"
+
+concurrency:
+  group: generate-catalog-csvs-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  generate-csvs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install rdflib
+
+      - name: Generate catalog CSVs
+        working-directory: tools/rdf_to_csv
+        run: |
+          set -euo pipefail
+          for script in \
+            asset_types_to_csv.py \
+            identifier_types_to_csv.py \
+            segment_types_to_csv.py \
+            genres_to_csv.py \
+            language_codes_to_csv.py \
+            country_codes_to_csv.py \
+            roles_to_csv.py \
+            ratings_to_csv.py
+          do
+            echo "Running ${script}"
+            python3 "${script}"
+          done
+
+      - name: Commit updated CSVs
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: regenerate catalog CSVs from SKOS sources"
+          file_pattern: "docs/csv/*.csv"
+          commit_user_name: github-actions[bot]
+          commit_user_email: github-actions[bot]@users.noreply.github.com
