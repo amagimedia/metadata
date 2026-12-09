@@ -2321,6 +2321,17 @@
     skos:note "Valid" ;
     skos:prefLabel "downrange production inc"@en .
 
+<https://metadata.amagi.tv/skos/amagi_ebu_IdentifierTypeCS#_dvtn>
+    a ebucore:IdentifierType ;
+    skos:altLabel "dvtn_id"@en ;
+    skos:changeNote """First version""" ;
+    skos:definition """External id provided from dvtn"""@en ;
+    skos:example "" ;
+    skos:historyNote "2026-12-09" ;
+    skos:inScheme <https://metadata.amagi.tv/skos/amagi_ebu_IdentifierTypeCS> ;
+    skos:note "Valid" ;
+    skos:prefLabel "dvtn"@en .
+
 <https://metadata.amagi.tv/skos/amagi_ebu_IdentifierTypeCS#_electric_distribution>
     a ebucore:IdentifierType ;
     skos:changeNote """First version""" ;
